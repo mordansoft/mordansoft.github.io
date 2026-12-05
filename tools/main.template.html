@@ -117,9 +117,7 @@
       .products .product:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--border); }
       .products .product:hover .product__shot img { transform: scale(1.045); }
     }
-    .carousel__nav { display: flex; align-items: center; gap: var(--space-5); margin-top: var(--space-2); }
-    .carousel__bar { position: relative; flex: 1; height: 2px; border-radius: 2px; background: var(--border-faint); overflow: hidden; }
-    .carousel__thumb { position: absolute; top: 0; left: 0; height: 100%; width: 25%; border-radius: 2px; background: var(--accent); will-change: transform; }
+    .carousel__nav { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-5); margin-top: var(--space-2); }
     .carousel__btns { display: flex; gap: var(--space-2); }
     .carousel__btn { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 999px; background: var(--surface-elevated); color: var(--text-primary); cursor: pointer; transition: background .3s ease, border-color .3s ease, color .3s ease, transform .3s cubic-bezier(.2,.7,.2,1); }
     .carousel__btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
@@ -521,7 +519,6 @@
         </div>
         </div>
         <div class="carousel__nav">
-          <div class="carousel__bar" aria-hidden="true"><div class="carousel__thumb"></div></div>
           <div class="carousel__btns">
             <button class="carousel__btn" type="button" data-dir="-1" aria-label="Previous app" aria-controls="apps-row"><i data-lucide="arrow-left"></i></button>
             <button class="carousel__btn" type="button" data-dir="1" aria-label="Next app" aria-controls="apps-row"><i data-lucide="arrow-right"></i></button>
@@ -679,26 +676,23 @@
         k.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
         track.appendChild(k);
       });
-      var thumb = document.querySelector('.carousel__thumb');
       var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var SPEED = 26;                    // px per second at full drift
-      var loopW = 0, step = 0, barW = 0, pos = 0, vel = reduced ? 0 : SPEED, hover = false, focus = false, visible = true;
+      var loopW = 0, step = 0, pos = 0, vel = reduced ? 0 : SPEED, hover = false, focus = false, visible = true;
       var holdUntil = 0, tween = null, drag = null, fling = 0, last = performance.now();
       function measure() {
         loopW = track.children[cards.length].offsetLeft - track.children[0].offsetLeft;
         step = track.children[1].offsetLeft - track.children[0].offsetLeft;
-        // The thumb wraps around the bar: its shadow, one bar-width to the left, is the part past the end.
-        if (thumb) { barW = thumb.parentNode.offsetWidth; thumb.style.width = Math.min(100, view.clientWidth / loopW * 100) + '%'; thumb.style.boxShadow = (-barW) + 'px 0 0 0 var(--accent)'; }
       }
       function wrap(x) { return ((x % loopW) + loopW) % loopW; }
       function paint() {
         track.style.transform = 'translate3d(' + (-wrap(pos)).toFixed(2) + 'px,0,0)';
-        if (thumb) thumb.style.transform = 'translate3d(' + (wrap(pos) / loopW * barW).toFixed(1) + 'px,0,0)';
       }
       var ease = function (x) { return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
       function glide(dir) {
-        var from = pos, to = Math.round((pos + dir * step) / step) * step;
-        if (to === from) to += dir * step;
+        // A click during a glide adds one more card to where the glide was going.
+        var from = pos, base = tween ? tween.to : pos, to = Math.round((base + dir * step) / step) * step;
+        if (to === base) to += dir * step;
         tween = { from: from, to: to, t0: performance.now(), d: reduced ? 1 : 700 };
         holdUntil = performance.now() + 5000; vel = 0;
       }
