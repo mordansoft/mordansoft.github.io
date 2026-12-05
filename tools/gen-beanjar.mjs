@@ -1,6 +1,6 @@
 // Builds /beanjar/ in every language that has i18n/beanjar/<lang>.mjs (en, uk, ru: the app's own).
 //   node tools/gen-beanjar.mjs
-// Not in the sitemap and noindex until the app is out and its name is final.
+// In the sitemap since 05.12.2026: the app is live in both stores as «Beanjar: Chores & Rewards».
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
@@ -68,4 +68,10 @@ for (const L of live) {
   built.push(L.code);
 }
 
-console.log(`beanjar page in ${built.length} languages: ${built.join(' ')}; not in the sitemap`);
+let sm = readFileSync(`${ROOT}sitemap.xml`, 'utf8');
+sm = sm.replace(/  <url>\s*<loc>https:\/\/mordansoft\.com\/(?:[a-z-]+\/)?beanjar\/<\/loc>[\s\S]*?<\/url>\n/g, '');
+const alt = live.map((L) => `    <xhtml:link rel="alternate" hreflang="${L.code}" href="${urlOf(L)}"/>`).join('\n');
+const block = live.map((L) => `  <url>\n    <loc>${urlOf(L)}</loc>\n${alt}\n    <priority>${L.code === 'en' ? '0.9' : '0.8'}</priority>\n  </url>\n`).join('');
+sm = sm.replace('</urlset>', block + '</urlset>');
+writeFileSync(`${ROOT}sitemap.xml`, sm);
+console.log(`beanjar page in ${built.length} languages: ${built.join(' ')}; sitemap updated`);

@@ -116,7 +116,7 @@ export default [
   "A row counter that holds the whole pattern — rows, repeats, notes that pop up where they matter. Offline, no account.",
   "// In the workshop — not in the stores yet",
   "Kids' chores, one ticket a day",
-  "Parents set the tasks, the child confirms them, and the day's ticket says plainly whether they can go out. In store review now.",
+  "Parents set the tasks, the child confirms them, and the day's ticket says plainly whether they can go out.",
   "Fixed price, a named deadline, builds ready to submit. You know the niche and bring the users — we assemble the app.",
   "Utility app, turnkey",
   "Your niche and your reference, on Flutter for iOS and Android: onboarding, paywall, subscriptions, event analytics. You get builds ready to submit and the source code.",
@@ -143,5 +143,7 @@ export default [
   "Two weeks of free fixes for anything found after delivery.",
   "Anything else — we scope it and name the price before the work starts.",
   "Bodyweight skills, step by step",
-  "Five branches, 47 steps, each one an exercise with a target you can check. Push-ups and pull-ups free forever. Coming to the stores.",
+  "Five branches, 47 steps, each one an exercise with a target you can check. Push-ups and pull-ups free forever.",
+  "Ear training by scale degree",
+  "Ear training that explains your mistakes: a cadence sets the key, one note plays, you name the degree — and every miss gets one line of why. Offline, no account.",
 ];

@@ -3,8 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Not in the sitemap and not indexed until the app is out and its name is final. -->
-  <meta name="robots" content="noindex">
   <link rel="icon" type="image/svg+xml" href="/assets/beanjar/icon.svg">
   <title>Beanjar — квиток дня для дитячих обов'язків · MordanSoft</title>
   <meta name="description" content="Beanjar: задайте дитині обов'язки на день, вона відмічає зроблене, а квиток дня відповідає, чи можна гуляти. Бонус за день, додаткові завдання, нагороди.">
@@ -246,14 +244,15 @@
             <p class="detail__tagline">Квиток дня для дитячих обов'язків. Усе зроблено — можна гуляти.</p>
             <p class="detail__blurb">Ви один раз задаєте обов'язки на день. Дитина відмічає їх на своєму телефоні, і квиток стає зеленим: «Можна гуляти». Той самий квиток ви бачите у себе будь-коли, не питаючи.</p>
             <div class="detail__tags">
+              <span class="ms-tag ms-tag--accent">iOS</span>
               <span class="ms-tag ms-tag--accent">Android</span>
               <span class="ms-tag">Для батьків і дітей</span>
               <span class="ms-tag">Працює без мережі</span>
               <span class="ms-tag">Без реклами</span>
             </div>
-            <div class="detail__cta">
-              <span class="soon"><i data-lucide="clock"></i>Незабаром у Google Play</span>
-              <a class="ms-btn ms-btn--primary" href="mailto:mordansoft@gmail.com?subject=Beanjar">Спробувати раніше за всіх</a>
+            <div class="detail__cta store-badges">
+              <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.mordansoft.kidtasks" target="_blank" rel="noopener" aria-label="Get Beanjar on Google Play"><img src="/assets/badges/google-play.svg" alt="Get it on Google Play"></a>
+              <a class="store-badge" href="https://apps.apple.com/app/id6834087971" target="_blank" rel="noopener" aria-label="Download Beanjar on the App Store"><img src="/assets/badges/app-store.svg" alt="Download on the App Store"></a>
             </div>
             <div class="detail__specs">
               <span><b>Дитина входить за QR-кодом</b></span>
@@ -360,9 +359,12 @@
     <!-- Closing -->
     <section class="section detail-close">
       <div class="ms-container ms-container--narrow js-reveal">
-        <h2 class="detail-close__title">Незабаром у Google Play</h2>
-        <p class="detail-close__text">Ми зробили Beanjar із паперового квитка, яким користуємося вдома, і зараз його перевіряємо. Напишіть нам, якщо хочете спробувати раніше.</p>
-        <a class="ms-btn ms-btn--primary" href="mailto:mordansoft@gmail.com?subject=Beanjar">Написати нам</a>
+        <h2 class="detail-close__title">Вже в App Store і Google Play</h2>
+        <p class="detail-close__text">Встановіть Beanjar собі й дитині, з’єднайте телефони QR-кодом і заповніть перший квиток. Відповіді на часті запитання — на <a href="/beanjar/support.html">сторінці підтримки</a>.</p>
+        <div class="detail__cta store-badges" style="justify-content: center; margin-top: var(--space-6);">
+              <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.mordansoft.kidtasks" target="_blank" rel="noopener" aria-label="Get Beanjar on Google Play"><img src="/assets/badges/google-play.svg" alt="Get it on Google Play"></a>
+              <a class="store-badge" href="https://apps.apple.com/app/id6834087971" target="_blank" rel="noopener" aria-label="Download Beanjar on the App Store"><img src="/assets/badges/app-store.svg" alt="Download on the App Store"></a>
+            </div>
       </div>
     </section>
   </main>

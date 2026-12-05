@@ -116,7 +116,7 @@ export default [
   "Licznik rzędów, który trzyma cały wzór — rzędy, powtórzenia, notatki pojawiające się tam, gdzie trzeba. Offline, bez konta.",
   "// W pracowni — jeszcze nie w sklepach",
   "Obowiązki dzieci, jeden bilet dziennie",
-  "Rodzice ustalają zadania, dziecko je potwierdza, a bilet dnia wprost mówi, czy można wyjść. Teraz w weryfikacji w sklepach.",
+  "Rodzice ustalają zadania, dziecko je potwierdza, a bilet dnia wprost mówi, czy można wyjść.",
   "Stała cena, podany termin, buildy gotowe do wysyłki. Znasz niszę i przyprowadzasz użytkowników — my składamy aplikację.",
   "Aplikacja-narzędzie pod klucz",
   "Twoja nisza i Twój wzorzec, na Flutterze dla iOS i Androida: onboarding, ekran płatności, subskrypcje, analityka zdarzeń. Oddajemy buildy gotowe do wysyłki i kod źródłowy.",
@@ -143,5 +143,7 @@ export default [
   "Dwa tygodnie po oddaniu bezpłatnie poprawiamy znalezione błędy.",
   "Nietypowe zadanie — wyceniamy i podajemy cenę przed startem.",
   "Ciężar własnego ciała, stopień po stopniu",
-  "Pięć gałęzi, 47 stopni, każdy to ćwiczenie z normą, którą da się sprawdzić. Pompki i podciągnięcia za darmo na zawsze. Wkrótce w sklepach.",
+  "Pięć gałęzi, 47 stopni, każdy to ćwiczenie z normą, którą da się sprawdzić. Pompki i podciągnięcia za darmo na zawsze.",
+  "Kształcenie słuchu według stopni gamy",
+  "Trening słuchu, który wyjaśnia błędy: kadencja ustala tonację, brzmi jeden dźwięk, a ty nazywasz stopień — każda pomyłka dostaje jedno zdanie wyjaśnienia. Offline, bez konta.",
 ];

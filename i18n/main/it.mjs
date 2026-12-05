@@ -116,7 +116,7 @@ export default [
   "Un contafile che tiene l'intero schema: file, ripetizioni e note che compaiono dove servono. Offline, senza account.",
   "// In officina — non ancora negli store",
   "Faccende dei bambini, un biglietto al giorno",
-  "I genitori assegnano i compiti, il bambino li conferma e il biglietto del giorno dice chiaramente se può uscire. Ora in revisione negli store.",
+  "I genitori assegnano i compiti, il bambino li conferma e il biglietto del giorno dice chiaramente se può uscire.",
   "Prezzo fisso, scadenza dichiarata, build pronte da inviare. Tu conosci la nicchia e porti gli utenti; noi montiamo l'app.",
   "App di utilità, chiavi in mano",
   "La tua nicchia e il tuo riferimento, in Flutter per iOS e Android: onboarding, schermata di pagamento, abbonamenti, analytics degli eventi. Consegniamo le build pronte da inviare e il codice sorgente.",
@@ -143,5 +143,7 @@ export default [
   "Due settimane di correzioni gratuite per ciò che emerge dopo la consegna.",
   "Qualcosa di diverso? Lo valutiamo e diciamo il prezzo prima di iniziare.",
   "Abilità a corpo libero, gradino dopo gradino",
-  "Cinque rami, 47 gradini, ognuno un esercizio con un obiettivo verificabile. Piegamenti e trazioni gratis per sempre. Presto negli store.",
+  "Cinque rami, 47 gradini, ognuno un esercizio con un obiettivo verificabile. Piegamenti e trazioni gratis per sempre.",
+  "Ear training per gradi della scala",
+  "Ear training che spiega gli errori: una cadenza fissa la tonalità, suona una nota e tu ne dici il grado — ogni errore ha una riga di spiegazione. Offline, senza account.",
 ];

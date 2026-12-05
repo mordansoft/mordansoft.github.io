@@ -116,7 +116,7 @@ export default [
   "Ein Reihenzähler, der die ganze Anleitung hält — Reihen, Wiederholungen und Notizen, die genau dort auftauchen, wo sie zählen. Offline, ohne Konto.",
   "// In der Werkstatt — noch nicht in den Stores",
   "Aufgaben der Kinder, ein Ticket pro Tag",
-  "Eltern geben die Aufgaben vor, das Kind bestätigt sie, und das Tagesticket sagt klar, ob es rausdarf. Derzeit in der Store-Prüfung.",
+  "Eltern geben die Aufgaben vor, das Kind bestätigt sie, und das Tagesticket sagt klar, ob es rausdarf.",
   "Fester Preis, genannter Termin, Builds fertig zur Einreichung. Sie kennen die Nische und bringen die Nutzer — wir bauen die App.",
   "Utility-App, schlüsselfertig",
   "Ihre Nische und Ihre Referenz, in Flutter für iOS und Android: Onboarding, Paywall, Abos, Event-Analytics. Sie bekommen einreichfertige Builds und den Quellcode.",
@@ -143,5 +143,7 @@ export default [
   "Zwei Wochen nach Übergabe beheben wir gefundene Fehler kostenlos.",
   "Etwas anderes? Wir schätzen es ein und nennen den Preis, bevor die Arbeit beginnt.",
   "Körpergewichtsübungen, Stufe für Stufe",
-  "Fünf Zweige, 47 Stufen, jede eine Übung mit prüfbarer Vorgabe. Liegestütze und Klimmzüge für immer kostenlos. Bald in den Stores.",
+  "Fünf Zweige, 47 Stufen, jede eine Übung mit prüfbarer Vorgabe. Liegestütze und Klimmzüge für immer kostenlos.",
+  "Gehörbildung nach Tonstufen",
+  "Gehörtraining, das Fehler erklärt: Eine Kadenz legt die Tonart fest, ein Ton erklingt, Sie nennen die Stufe – und jeder Fehler bekommt eine Zeile Erklärung. Offline, ohne Konto.",
 ];

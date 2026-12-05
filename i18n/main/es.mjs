@@ -116,7 +116,7 @@ export default [
   "Un contador que guarda el patrón entero: vueltas, repeticiones y notas que aparecen justo donde importan. Sin conexión, sin cuenta.",
   "// En el taller — aún no está en las tiendas",
   "Tareas de los niños, un ticket al día",
-  "Los padres ponen las tareas, el niño las confirma y el ticket del día dice claramente si puede salir. Ahora en revisión en las tiendas.",
+  "Los padres ponen las tareas, el niño las confirma y el ticket del día dice claramente si puede salir.",
   "Precio cerrado, plazo con fecha y compilaciones listas para enviar. Tú conoces el nicho y traes a los usuarios; nosotros montamos la app.",
   "App de utilidad, llave en mano",
   "Tu nicho y tu referencia, en Flutter para iOS y Android: onboarding, pantalla de pago, suscripciones y analítica de eventos. Entregamos las compilaciones listas para enviar y el código fuente.",
@@ -143,5 +143,7 @@ export default [
   "Dos semanas de correcciones gratis para lo que aparezca tras la entrega.",
   "¿Algo distinto? Lo estimamos y decimos el precio antes de empezar.",
   "Habilidades con el peso del cuerpo, escalón a escalón",
-  "Cinco ramas, 47 escalones, cada uno un ejercicio con una meta que puedes comprobar. Flexiones y dominadas gratis para siempre. Pronto en las tiendas.",
+  "Cinco ramas, 47 escalones, cada uno un ejercicio con una meta que puedes comprobar. Flexiones y dominadas gratis para siempre.",
+  "Entrenamiento auditivo por grados",
+  "Entrenamiento auditivo que explica tus errores: una cadencia fija la tonalidad, suena una nota y nombras el grado; cada fallo recibe una línea de por qué. Sin conexión, sin cuenta.",
 ];

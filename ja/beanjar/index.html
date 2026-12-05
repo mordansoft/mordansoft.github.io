@@ -3,8 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Not in the sitemap and not indexed until the app is out and its name is final. -->
-  <meta name="robots" content="noindex">
   <link rel="icon" type="image/svg+xml" href="/assets/beanjar/icon.svg">
   <title>Beanjar — お子さんのお手伝いのための今日のチケット · MordanSoft</title>
   <meta name="description" content="Beanjar:お子さんの1日のお手伝いを決めると、お子さんがチェックし、今日のチケットが遊びに行けるかを教えてくれます。1日のボーナス、追加タスク、ごほうび。">
@@ -246,14 +244,15 @@
             <p class="detail__tagline">お子さんのお手伝いのための「今日のチケット」。全部できたら、遊びに行けます。</p>
             <p class="detail__blurb">その日のお手伝いを、最初に一度決めるだけ。お子さんが自分のスマホでチェックしていくと、チケットが緑色になり「遊びに行けるよ」と表示されます。同じチケットは、保護者のスマホからいつでも見られます。聞かなくても大丈夫です。</p>
             <div class="detail__tags">
+              <span class="ms-tag ms-tag--accent">iOS</span>
               <span class="ms-tag ms-tag--accent">Android</span>
               <span class="ms-tag">保護者とお子さんのために</span>
               <span class="ms-tag">オフラインで使えます</span>
               <span class="ms-tag">広告なし</span>
             </div>
-            <div class="detail__cta">
-              <span class="soon"><i data-lucide="clock"></i>Google Play で近日公開</span>
-              <a class="ms-btn ms-btn--primary" href="mailto:mordansoft@gmail.com?subject=Beanjar">先行利用を申し込む</a>
+            <div class="detail__cta store-badges">
+              <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.mordansoft.kidtasks" target="_blank" rel="noopener" aria-label="Get Beanjar on Google Play"><img src="/assets/badges/google-play.svg" alt="Get it on Google Play"></a>
+              <a class="store-badge" href="https://apps.apple.com/app/id6834087971" target="_blank" rel="noopener" aria-label="Download Beanjar on the App Store"><img src="/assets/badges/app-store.svg" alt="Download on the App Store"></a>
             </div>
             <div class="detail__specs">
               <span><b>お子さんは QR コードで参加</b></span>
@@ -360,9 +359,12 @@
     <!-- Closing -->
     <section class="section detail-close">
       <div class="ms-container ms-container--narrow js-reveal">
-        <h2 class="detail-close__title">Google Play で近日公開</h2>
-        <p class="detail-close__text">Beanjar は、私たちの家で使っている紙のチケットから生まれました。現在テスト中です。先に試してみたい方は、ご連絡ください。</p>
-        <a class="ms-btn ms-btn--primary" href="mailto:mordansoft@gmail.com?subject=Beanjar">メッセージを送る</a>
+        <h2 class="detail-close__title">App Store と Google Play で配信中</h2>
+        <p class="detail-close__text">Beanjar をあなたとお子さんのスマホに入れ、QR コードでつないで、最初のチケットを作りましょう。よくある質問は<a href="/beanjar/support.html">サポートページ</a>にまとめています。</p>
+        <div class="detail__cta store-badges" style="justify-content: center; margin-top: var(--space-6);">
+              <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.mordansoft.kidtasks" target="_blank" rel="noopener" aria-label="Get Beanjar on Google Play"><img src="/assets/badges/google-play.svg" alt="Get it on Google Play"></a>
+              <a class="store-badge" href="https://apps.apple.com/app/id6834087971" target="_blank" rel="noopener" aria-label="Download Beanjar on the App Store"><img src="/assets/badges/app-store.svg" alt="Download on the App Store"></a>
+            </div>
       </div>
     </section>
   </main>

@@ -116,7 +116,7 @@ export default [
   "Um contador que guarda a receita inteira: carreiras, repetições e notas que aparecem onde importam. Offline, sem conta.",
   "// Na oficina — ainda não está nas lojas",
   "Tarefas das crianças, um tíquete por dia",
-  "Os pais definem as tarefas, a criança confirma, e o tíquete do dia diz sem rodeios se pode sair. Em análise nas lojas.",
+  "Os pais definem as tarefas, a criança confirma, e o tíquete do dia diz sem rodeios se pode sair.",
   "Preço fechado, prazo declarado e builds prontas para enviar. Você conhece o nicho e traz os usuários; a gente monta o app.",
   "App utilitário, chave na mão",
   "Seu nicho e sua referência, em Flutter para iOS e Android: onboarding, tela de pagamento, assinaturas e analytics de eventos. Entregamos as builds prontas para enviar e o código-fonte.",
@@ -143,5 +143,7 @@ export default [
   "Duas semanas de correções grátis para o que aparecer depois da entrega.",
   "Outra coisa? A gente estima e diz o preço antes de começar.",
   "Habilidades com o peso do corpo, degrau a degrau",
-  "Cinco ramos, 47 degraus, cada um um exercício com uma meta que dá para conferir. Flexões e barras de graça para sempre. Em breve nas lojas.",
+  "Cinco ramos, 47 degraus, cada um um exercício com uma meta que dá para conferir. Flexões e barras de graça para sempre.",
+  "Percepção musical por graus",
+  "Treino de percepção que explica seus erros: uma cadência define o tom, toca uma nota e você diz o grau — e cada erro ganha uma linha de explicação. Offline, sem conta.",
 ];

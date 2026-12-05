@@ -116,7 +116,7 @@ export default [
   "Un compte-rangs qui garde tout le patron : rangs, répétitions et notes qui surgissent là où il faut. Hors ligne, sans compte.",
   "// À l'atelier — pas encore sur les stores",
   "Les tâches des enfants, un ticket par jour",
-  "Les parents fixent les tâches, l'enfant les valide, et le ticket du jour dit clairement s'il peut sortir. En cours de validation sur les stores.",
+  "Les parents fixent les tâches, l'enfant les valide, et le ticket du jour dit clairement s'il peut sortir.",
   "Prix ferme, délai annoncé, builds prêtes à soumettre. Vous connaissez la niche et amenez les utilisateurs ; nous assemblons l'application.",
   "Application utilitaire, clé en main",
   "Votre niche et votre référence, en Flutter pour iOS et Android : onboarding, écran de paiement, abonnements, analytics d'événements. Nous livrons les builds prêtes à soumettre et le code source.",
@@ -143,5 +143,7 @@ export default [
   "Deux semaines de corrections gratuites pour tout ce qui apparaît après la livraison.",
   "Autre chose ? Nous chiffrons et annonçons le prix avant de commencer.",
   "Le poids du corps, échelon par échelon",
-  "Cinq branches, 47 échelons, chacun un exercice avec un objectif vérifiable. Pompes et tractions gratuites pour toujours. Bientôt sur les stores.",
+  "Cinq branches, 47 échelons, chacun un exercice avec un objectif vérifiable. Pompes et tractions gratuites pour toujours.",
+  "L’oreille par degrés de la gamme",
+  "Un entraînement de l’oreille qui explique vos erreurs : une cadence pose la tonalité, une note sonne, vous nommez le degré — et chaque erreur reçoit une ligne d’explication. Hors ligne, sans compte.",
 ];

@@ -116,7 +116,7 @@ export default [
   "Tüm deseni tutan bir sıra sayacı — sıralar, tekrarlar ve tam gerektiği yerde beliren notlar. Çevrimdışı, hesap yok.",
   "// Atölyede — henüz mağazalarda değil",
   "Çocuk işleri, günde bir bilet",
-  "Ebeveyn görevleri verir, çocuk yaptığını onaylar, günün bileti de dışarı çıkabilir mi, açıkça söyler. Şu anda mağaza incelemesinde.",
+  "Ebeveyn görevleri verir, çocuk yaptığını onaylar, günün bileti de dışarı çıkabilir mi, açıkça söyler.",
   "Sabit fiyat, net teslim tarihi ve gönderime hazır derlemeler. Nişi siz biliyor, kullanıcıyı siz getiriyorsunuz; uygulamayı biz kuruyoruz.",
   "Anahtar teslim araç uygulaması",
   "Sizin nişiniz ve referansınız, iOS ve Android için Flutter'da: onboarding, ödeme ekranı, abonelikler, olay analitiği. Gönderime hazır derlemeleri ve kaynak kodu veriyoruz.",
@@ -143,5 +143,7 @@ export default [
   "Teslimden sonra bulunan hatalar iki hafta boyunca ücretsiz düzeltilir.",
   "Farklı bir iş mi? Başlamadan önce fiyatlandırıp fiyatı söylüyoruz.",
   "Vücut ağırlığı becerileri, basamak basamak",
-  "Beş dal, 47 basamak; her biri ölçülebilir hedefi olan bir egzersiz. Şınav ve barfiks sonsuza dek ücretsiz. Yakında mağazalarda.",
+  "Beş dal, 47 basamak; her biri ölçülebilir hedefi olan bir egzersiz. Şınav ve barfiks sonsuza dek ücretsiz.",
+  "Derece derece kulak eğitimi",
+  "Hatalarınızı açıklayan kulak eğitimi: bir kadans tonu kurar, tek bir nota çalar, siz dereceyi söylersiniz — her hatanın nedeni tek satırla açıklanır. Çevrimdışı, hesap gerekmez.",
 ];
