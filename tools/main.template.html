@@ -98,10 +98,18 @@
     .section__title { font-size: var(--text-h1); font-weight: 600; letter-spacing: var(--tracking-tighter); color: var(--text-primary); }
     .section__kicker { font-size: var(--text-base); color: var(--text-muted); max-width: 36ch; }
 
-    .products { display: grid; grid-template-columns: 1fr; gap: var(--space-5); }
-    @media (min-width: 720px) { .products { grid-template-columns: repeat(2, 1fr); } }
-    @media (min-width: 1020px) { .products { grid-template-columns: repeat(3, 1fr); } }
-    @media (min-width: 1320px) { .products { grid-template-columns: repeat(4, 1fr); } }
+    /* Apps carousel: one row, scroll-snap, auto-advance (script at the bottom). */
+    .carousel { position: relative; }
+    .products { --per: 1.15; --gap: var(--space-5); display: flex; gap: var(--gap); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; padding: var(--space-2) 2px var(--space-6); margin: 0 -2px; }
+    .products::-webkit-scrollbar { display: none; }
+    .products > .product { flex: 0 0 calc((100% - (var(--per) - 1) * var(--gap)) / var(--per)); scroll-snap-align: start; }
+    @media (min-width: 720px) { .products { --per: 2; } }
+    @media (min-width: 1020px) { .products { --per: 3; } }
+    @media (min-width: 1320px) { .products { --per: 4; } }
+    .carousel__nav { display: flex; justify-content: flex-end; gap: var(--space-2); margin-top: var(--space-2); }
+    .carousel__btn { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border-strong); border-radius: 999px; background: var(--surface-elevated); color: var(--text-primary); cursor: pointer; transition: background .15s ease, border-color .15s ease; }
+    .carousel__btn:hover { background: var(--accent-subtle); border-color: var(--accent-subtle); color: var(--accent-text); }
+    .carousel__btn svg { width: 18px; height: 18px; }
     .product { background: var(--surface-elevated); border: 1px solid var(--border-faint); border-radius: var(--radius-lg); padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4); box-shadow: var(--shadow-sm); }
     .product__head { display: flex; align-items: center; gap: var(--space-3); }
     .product__icon { width: 56px; height: 56px; border-radius: var(--radius-md); flex: none; overflow: hidden; background: var(--grey-100); }
@@ -379,9 +387,10 @@
           </div>
           <p class="section__kicker">{{26}}</p>
         </div>
-        <div class="products">
+        <div class="carousel js-reveal">
+        <div class="products" id="apps-row" tabindex="0" aria-label="MordanSoft apps">
 
-          <article class="product js-reveal" data-delay="1">
+          <article class="product" data-delay="1">
             <div class="product__shot"><img src="assets/img/banners/aok.jpg" alt="AoK — the knives list" width="1024" height="500" loading="lazy"></div>
             <div class="product__head">
               <div class="product__icon"><img src="assets/img/aok/icon.png" alt="AoK app icon"></div>
@@ -397,7 +406,7 @@
             </div>
           </article>
 
-          <article class="product js-reveal" data-delay="2">
+          <article class="product" data-delay="2">
             <div class="product__shot"><img src="assets/img/banners/saltcure.jpg" alt="SaltCure — the cure calculator" width="1024" height="500" loading="lazy"></div>
             <div class="product__head">
               <div class="product__icon"><img src="assets/saltcure/icon.png" alt="SaltCure app icon"></div>
@@ -413,7 +422,7 @@
             </div>
           </article>
 
-          <article class="product js-reveal" data-delay="3">
+          <article class="product" data-delay="3">
             <div class="product__shot"><img src="assets/img/banners/sloviko.jpg" alt="Sloviko — picking the right translation" width="1024" height="500" loading="lazy"></div>
             <div class="product__head">
               <div class="product__icon"><img src="assets/sloviko-icon.png" alt="Sloviko app icon"></div>
@@ -429,7 +438,7 @@
             </div>
           </article>
 
-          <article class="product js-reveal" data-delay="4">
+          <article class="product" data-delay="4">
             <div class="product__shot"><img src="assets/img/banners/rowline.jpg" alt="Rowline — the counters on the work screen" width="1024" height="500" loading="lazy"></div>
             <div class="product__head">
               <div class="product__icon"><img src="assets/img/rowline/icon.png" alt="Rowline app icon"></div>
@@ -445,7 +454,7 @@
             </div>
           </article>
 
-          <article class="product js-reveal" data-delay="1">
+          <article class="product" data-delay="1">
             <div class="product__shot"><img src="assets/img/banners/bodyladder.jpg" alt="Bodyladder — the skill tree" width="1024" height="500" loading="lazy"></div>
             <div class="product__head">
               <div class="product__icon"><img src="assets/img/bodyladder/icon.png" alt="Bodyladder app icon"></div>
@@ -461,7 +470,7 @@
             </div>
           </article>
 
-          <article class="product js-reveal" data-delay="2">
+          <article class="product" data-delay="2">
             <div class="product__shot"><img src="assets/img/banners/beanjar.jpg" alt="Beanjar — the ticket of the day" width="1024" height="500" loading="lazy"></div>
             <div class="product__head">
               <div class="product__icon"><img src="assets/beanjar/icon.svg" alt="Beanjar app icon"></div>
@@ -477,7 +486,7 @@
             </div>
           </article>
 
-          <article class="product js-reveal" data-delay="3">
+          <article class="product" data-delay="3">
             <div class="product__shot"><img src="assets/img/banners/toneladder.jpg" alt="Toneladder — hear the degree, not the note" width="1024" height="500" loading="lazy"></div>
             <div class="product__head">
               <div class="product__icon"><img src="assets/img/toneladder/icon.png" alt="Toneladder app icon"></div>
@@ -493,6 +502,11 @@
             </div>
           </article>
 
+        </div>
+        <div class="carousel__nav">
+          <button class="carousel__btn" type="button" data-dir="-1" aria-label="Previous app" aria-controls="apps-row"><i data-lucide="arrow-left"></i></button>
+          <button class="carousel__btn" type="button" data-dir="1" aria-label="Next app" aria-controls="apps-row"><i data-lucide="arrow-right"></i></button>
+        </div>
         </div>
       </div>
     </section>
@@ -630,6 +644,38 @@
         entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
       }, { threshold: 0.08, rootMargin: '0px 0px -5% 0px' });
       els.forEach(function (el) { io.observe(el); });
+    }());
+    (function () {
+      // Apps carousel: advance one card every 4 s, loop to the start; stop while the
+      // visitor hovers, focuses or touches it, while it is off screen or the tab is hidden.
+      var row = document.getElementById('apps-row');
+      if (!row) return;
+      var step = function () { var c = row.querySelector('.product'); return c ? c.getBoundingClientRect().width + parseFloat(getComputedStyle(row).columnGap || 0) : row.clientWidth; };
+      var go = function (dir) {
+        var max = row.scrollWidth - row.clientWidth - 2;
+        if (dir > 0 && row.scrollLeft >= max) row.scrollTo({ left: 0, behavior: 'smooth' });
+        else if (dir < 0 && row.scrollLeft <= 2) row.scrollTo({ left: max + 2, behavior: 'smooth' });
+        else row.scrollBy({ left: dir * step(), behavior: 'smooth' });
+      };
+      var paused = false, visible = false, resumeAt = 0;
+      var hold = function (ms) { resumeAt = Date.now() + ms; };
+      document.querySelectorAll('.carousel__btn').forEach(function (b) {
+        b.addEventListener('click', function () { go(+b.dataset.dir); hold(8000); });
+      });
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var wrap = row.parentNode;
+      wrap.addEventListener('mouseenter', function () { paused = true; });
+      wrap.addEventListener('mouseleave', function () { paused = false; });
+      wrap.addEventListener('focusin', function () { paused = true; });
+      wrap.addEventListener('focusout', function () { paused = false; });
+      row.addEventListener('pointerdown', function () { hold(8000); }, { passive: true });
+      row.addEventListener('wheel', function () { hold(8000); }, { passive: true });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }, { threshold: 0.3 }).observe(row);
+      else visible = true;
+      setInterval(function () {
+        if (paused || !visible || document.hidden || Date.now() < resumeAt) return;
+        go(1);
+      }, 4000);
     }());
     (function () {
       var form = document.getElementById('contact-form');
