@@ -109,17 +109,32 @@
     .section__title { font-size: var(--text-h1); font-weight: 600; letter-spacing: var(--tracking-tighter); color: var(--text-primary); }
     .section__kicker { font-size: var(--text-base); color: var(--text-muted); max-width: 36ch; }
 
-    /* Apps carousel: one row, scroll-snap, auto-advance (script at the bottom). */
+    /* Apps carousel: an endless row that drifts on its own (script at the bottom). */
     .carousel { position: relative; }
-    .products { --per: 1.15; --gap: var(--space-5); display: flex; gap: var(--gap); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; padding: var(--space-2) 2px var(--space-6); margin: 0 -2px; }
-    .products::-webkit-scrollbar { display: none; }
-    .products > .product { flex: 0 0 calc((100% - (var(--per) - 1) * var(--gap)) / var(--per)); scroll-snap-align: start; }
-    @media (min-width: 720px) { .products { --per: 2; } }
+    .products { --per: 1.15; --gap: var(--space-5); --fade: 24px; container-type: inline-size; overflow: hidden; padding: var(--space-3) 0 var(--space-8); margin: calc(-1 * var(--space-3)) 0 0;
+      -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--fade), #000 calc(100% - var(--fade)), transparent 100%);
+              mask-image: linear-gradient(to right, transparent 0, #000 var(--fade), #000 calc(100% - var(--fade)), transparent 100%); }
+    .products__track { display: flex; gap: var(--gap); width: max-content; will-change: transform; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+    .products__track.is-dragging { cursor: grabbing; }
+    .products__track.is-dragging .product { transition-duration: 0s; }
+    .products__track img { -webkit-user-drag: none; pointer-events: none; }
+    .products__track > .product { flex: 0 0 calc((100cqw - (var(--per) - 1) * var(--gap)) / var(--per)); }
+    @media (min-width: 720px) { .products { --per: 2; --fade: 48px; } }
     @media (min-width: 1020px) { .products { --per: 3; } }
-    @media (min-width: 1320px) { .products { --per: 4; } }
-    .carousel__nav { display: flex; justify-content: flex-end; gap: var(--space-2); margin-top: var(--space-2); }
-    .carousel__btn { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border-strong); border-radius: 999px; background: var(--surface-elevated); color: var(--text-primary); cursor: pointer; transition: background .15s ease, border-color .15s ease; }
-    .carousel__btn:hover { background: var(--accent-subtle); border-color: var(--accent-subtle); color: var(--accent-text); }
+    @media (min-width: 1320px) { .products { --per: 4; --fade: 72px; } }
+    .products .product { transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s cubic-bezier(.2,.7,.2,1), border-color .5s ease; }
+    .products .product__shot img { transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+    @media (hover: hover) {
+      .products .product:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--border); }
+      .products .product:hover .product__shot img { transform: scale(1.045); }
+    }
+    .carousel__nav { display: flex; align-items: center; gap: var(--space-5); margin-top: var(--space-2); }
+    .carousel__bar { position: relative; flex: 1; height: 2px; border-radius: 2px; background: var(--border-faint); overflow: hidden; }
+    .carousel__thumb { position: absolute; top: 0; left: 0; height: 100%; width: 25%; border-radius: 2px; background: var(--accent); will-change: transform; }
+    .carousel__btns { display: flex; gap: var(--space-2); }
+    .carousel__btn { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 999px; background: var(--surface-elevated); color: var(--text-primary); cursor: pointer; transition: background .3s ease, border-color .3s ease, color .3s ease, transform .3s cubic-bezier(.2,.7,.2,1); }
+    .carousel__btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .carousel__btn:active { transform: scale(.94); }
     .carousel__btn svg { width: 18px; height: 18px; }
     .product { background: var(--surface-elevated); border: 1px solid var(--border-faint); border-radius: var(--radius-lg); padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4); box-shadow: var(--shadow-sm); }
     .product__head { display: flex; align-items: center; gap: var(--space-3); }
@@ -399,7 +414,8 @@
           <p class="section__kicker">Ognuno nato da un bisogno reale nostro — cucina, salumi, lingue.</p>
         </div>
         <div class="carousel js-reveal">
-        <div class="products" id="apps-row" tabindex="0" aria-label="MordanSoft apps">
+        <div class="products" id="apps-row" aria-label="MordanSoft apps">
+        <div class="products__track">
 
           <article class="product" data-delay="1">
             <div class="product__shot"><img src="../assets/img/banners/aok.jpg" alt="AoK — the knives list" width="1024" height="500" loading="lazy"></div>
@@ -514,9 +530,13 @@
           </article>
 
         </div>
+        </div>
         <div class="carousel__nav">
-          <button class="carousel__btn" type="button" data-dir="-1" aria-label="Previous app" aria-controls="apps-row"><i data-lucide="arrow-left"></i></button>
-          <button class="carousel__btn" type="button" data-dir="1" aria-label="Next app" aria-controls="apps-row"><i data-lucide="arrow-right"></i></button>
+          <div class="carousel__bar" aria-hidden="true"><div class="carousel__thumb"></div></div>
+          <div class="carousel__btns">
+            <button class="carousel__btn" type="button" data-dir="-1" aria-label="Previous app" aria-controls="apps-row"><i data-lucide="arrow-left"></i></button>
+            <button class="carousel__btn" type="button" data-dir="1" aria-label="Next app" aria-controls="apps-row"><i data-lucide="arrow-right"></i></button>
+          </div>
         </div>
         </div>
       </div>
@@ -657,36 +677,105 @@
       els.forEach(function (el) { io.observe(el); });
     }());
     (function () {
-      // Apps carousel: advance one card every 4 s, loop to the start; stop while the
-      // visitor hovers, focuses or touches it, while it is off screen or the tab is hidden.
-      var row = document.getElementById('apps-row');
-      if (!row) return;
-      var step = function () { var c = row.querySelector('.product'); return c ? c.getBoundingClientRect().width + parseFloat(getComputedStyle(row).columnGap || 0) : row.clientWidth; };
-      var go = function (dir) {
-        var max = row.scrollWidth - row.clientWidth - 2;
-        if (dir > 0 && row.scrollLeft >= max) row.scrollTo({ left: 0, behavior: 'smooth' });
-        else if (dir < 0 && row.scrollLeft <= 2) row.scrollTo({ left: max + 2, behavior: 'smooth' });
-        else row.scrollBy({ left: dir * step(), behavior: 'smooth' });
-      };
-      var paused = false, visible = false, resumeAt = 0;
-      var hold = function (ms) { resumeAt = Date.now() + ms; };
-      document.querySelectorAll('.carousel__btn').forEach(function (b) {
-        b.addEventListener('click', function () { go(+b.dataset.dir); hold(8000); });
+      // Apps carousel: an endless row. The cards are cloned once so the row can loop;
+      // it drifts slowly, eases to a stop under the pointer or focus, can be dragged
+      // with inertia, and the arrows glide one card. No drift under reduced motion.
+      var view = document.getElementById('apps-row');
+      if (!view) return;
+      var track = view.querySelector('.products__track');
+      var cards = Array.prototype.slice.call(track.children);
+      cards.forEach(function (c) {
+        var k = c.cloneNode(true);
+        k.setAttribute('aria-hidden', 'true'); k.setAttribute('inert', '');
+        k.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
+        track.appendChild(k);
       });
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      var wrap = row.parentNode;
-      wrap.addEventListener('mouseenter', function () { paused = true; });
-      wrap.addEventListener('mouseleave', function () { paused = false; });
-      wrap.addEventListener('focusin', function () { paused = true; });
-      wrap.addEventListener('focusout', function () { paused = false; });
-      row.addEventListener('pointerdown', function () { hold(8000); }, { passive: true });
-      row.addEventListener('wheel', function () { hold(8000); }, { passive: true });
-      if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }, { threshold: 0.3 }).observe(row);
-      else visible = true;
-      setInterval(function () {
-        if (paused || !visible || document.hidden || Date.now() < resumeAt) return;
-        go(1);
-      }, 4000);
+      var thumb = document.querySelector('.carousel__thumb');
+      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var SPEED = 26;                    // px per second at full drift
+      var loopW = 0, step = 0, barW = 0, pos = 0, vel = reduced ? 0 : SPEED, hover = false, focus = false, visible = true;
+      var holdUntil = 0, tween = null, drag = null, fling = 0, last = performance.now();
+      function measure() {
+        loopW = track.children[cards.length].offsetLeft - track.children[0].offsetLeft;
+        step = track.children[1].offsetLeft - track.children[0].offsetLeft;
+        // The thumb wraps around the bar: its shadow, one bar-width to the left, is the part past the end.
+        if (thumb) { barW = thumb.parentNode.offsetWidth; thumb.style.width = Math.min(100, view.clientWidth / loopW * 100) + '%'; thumb.style.boxShadow = (-barW) + 'px 0 0 0 var(--accent)'; }
+      }
+      function wrap(x) { return ((x % loopW) + loopW) % loopW; }
+      function paint() {
+        track.style.transform = 'translate3d(' + (-wrap(pos)).toFixed(2) + 'px,0,0)';
+        if (thumb) thumb.style.transform = 'translate3d(' + (wrap(pos) / loopW * barW).toFixed(1) + 'px,0,0)';
+      }
+      var ease = function (x) { return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+      function glide(dir) {
+        var from = pos, to = Math.round((pos + dir * step) / step) * step;
+        if (to === from) to += dir * step;
+        tween = { from: from, to: to, t0: performance.now(), d: reduced ? 1 : 700 };
+        holdUntil = performance.now() + 5000; vel = 0;
+      }
+      function frame(now) {
+        var dt = Math.min(0.05, (now - last) / 1000); last = now;
+        if (tween) {
+          var k = Math.min(1, (now - tween.t0) / tween.d);
+          pos = tween.from + (tween.to - tween.from) * ease(k);
+          if (k === 1) tween = null;
+        } else if (!drag) {
+          if (Math.abs(fling) > 2) { pos += fling * dt; fling *= Math.pow(0.04, dt); }
+          else {
+            fling = 0;
+            var target = (reduced || hover || focus || !visible || document.hidden || now < holdUntil) ? 0 : SPEED;
+            vel += (target - vel) * Math.min(1, dt * 2.2);
+            pos += vel * dt;
+          }
+        }
+        paint();
+        requestAnimationFrame(frame);
+      }
+      // Pointer: hover stops the drift; drag moves the row; a drag is not a click.
+      var wrapEl = view.parentNode;
+      wrapEl.addEventListener('mouseenter', function () { hover = true; });
+      wrapEl.addEventListener('mouseleave', function () { hover = false; });
+      wrapEl.addEventListener('focusin', function () { focus = true; });
+      wrapEl.addEventListener('focusout', function () { focus = false; });
+      track.addEventListener('pointerdown', function (e) {
+        if (e.button !== 0) return;
+        drag = { x: e.clientX, y: e.clientY, p: pos, moved: false, lx: e.clientX, lt: performance.now(), v: 0, id: e.pointerId };
+        tween = null; fling = 0; vel = 0;
+      });
+      window.addEventListener('pointermove', function (e) {
+        if (!drag || e.pointerId !== drag.id) return;
+        var dx = e.clientX - drag.x;
+        if (!drag.moved) {
+          if (Math.abs(dx) < 6) return;
+          if (Math.abs(e.clientY - drag.y) > Math.abs(dx)) { drag = null; return; }
+          drag.moved = true; track.classList.add('is-dragging');
+          try { track.setPointerCapture(e.pointerId); } catch (_) {}
+        }
+        var t = performance.now(), dtm = Math.max(1, t - drag.lt);
+        drag.v = 0.8 * (-(e.clientX - drag.lx) / dtm * 1000) + 0.2 * drag.v;
+        drag.lx = e.clientX; drag.lt = t;
+        pos = drag.p - dx;
+      });
+      function end() {
+        if (!drag) return;
+        if (drag.moved) { fling = Math.max(-3000, Math.min(3000, drag.v)); holdUntil = performance.now() + 4000; }
+        var moved = drag.moved; drag = null; track.classList.remove('is-dragging');
+        if (moved) track.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); }, { capture: true, once: true });
+      }
+      window.addEventListener('pointerup', end);
+      window.addEventListener('pointercancel', end);
+      view.addEventListener('wheel', function (e) {
+        if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+        e.preventDefault(); tween = null; fling = 0; vel = 0; pos += e.deltaX; holdUntil = performance.now() + 4000;
+      }, { passive: false });
+      document.querySelectorAll('.carousel__btn').forEach(function (b) {
+        b.addEventListener('click', function () { glide(+b.dataset.dir); });
+      });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }, { threshold: 0.2 }).observe(view);
+      measure();
+      window.addEventListener('resize', measure);
+      window.addEventListener('load', measure);
+      requestAnimationFrame(function (t) { last = t; frame(t); });
     }());
     (function () {
       var form = document.getElementById('contact-form');
