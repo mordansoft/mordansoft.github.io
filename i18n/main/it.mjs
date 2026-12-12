@@ -146,4 +146,6 @@ export default [
   "Cinque rami, 47 gradini, ognuno un esercizio con un obiettivo verificabile. Piegamenti e trazioni gratis per sempre.",
   "Ear training per gradi della scala",
   "Ear training che spiega gli errori: una cadenza fissa la tonalità, suona una nota e tu ne dici il grado — ogni errore ha una riga di spiegazione. Offline, senza account.",
+  "Ricalca qualsiasi foto su carta",
+  "Il telefono mostra l’immagine sopra il foglio: segui le linee con la matita e contorno e proporzioni vengono giusti. Le tue foto o 12 contorni pronti. Offline, senza account.",
 ];

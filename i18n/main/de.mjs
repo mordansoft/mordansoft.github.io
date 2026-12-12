@@ -146,4 +146,6 @@ export default [
   "Fünf Zweige, 47 Stufen, jede eine Übung mit prüfbarer Vorgabe. Liegestütze und Klimmzüge für immer kostenlos.",
   "Gehörbildung nach Tonstufen",
   "Gehörtraining, das Fehler erklärt: Eine Kadenz legt die Tonart fest, ein Ton erklingt, Sie nennen die Stufe – und jeder Fehler bekommt eine Zeile Erklärung. Offline, ohne Konto.",
+  "Jedes Foto aufs Papier abpausen",
+  "Dein Handy zeigt das Bild direkt über dem Papier: Fahre die Linien mit dem Bleistift nach, und Umriss und Proportionen stimmen. Eigene Fotos oder 12 fertige Umrisse. Offline, ohne Konto.",
 ];

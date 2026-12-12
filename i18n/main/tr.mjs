@@ -146,4 +146,6 @@ export default [
   "Beş dal, 47 basamak; her biri ölçülebilir hedefi olan bir egzersiz. Şınav ve barfiks sonsuza dek ücretsiz.",
   "Derece derece kulak eğitimi",
   "Hatalarınızı açıklayan kulak eğitimi: bir kadans tonu kurar, tek bir nota çalar, siz dereceyi söylersiniz — her hatanın nedeni tek satırla açıklanır. Çevrimdışı, hesap gerekmez.",
+  "Her fotoğrafı kâğıda geçir",
+  "Telefon resmi kâğıdının tam üstünde gösterir: çizgileri kalemle takip et, hatlar ve oranlar doğru çıksın. Kendi fotoğrafların ya da 12 hazır taslak. Çevrimdışı, hesap yok.",
 ];

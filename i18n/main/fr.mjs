@@ -146,4 +146,6 @@ export default [
   "Cinq branches, 47 échelons, chacun un exercice avec un objectif vérifiable. Pompes et tractions gratuites pour toujours.",
   "L’oreille par degrés de la gamme",
   "Un entraînement de l’oreille qui explique vos erreurs : une cadence pose la tonalité, une note sonne, vous nommez le degré — et chaque erreur reçoit une ligne d’explication. Hors ligne, sans compte.",
+  "Décalquez n’importe quelle photo",
+  "Le téléphone affiche l’image par-dessus votre feuille : suivez les lignes au crayon, le contour et les proportions sont justes. Vos photos ou 12 contours prêts. Hors ligne, sans compte.",
 ];

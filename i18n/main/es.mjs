@@ -146,4 +146,6 @@ export default [
   "Cinco ramas, 47 escalones, cada uno un ejercicio con una meta que puedes comprobar. Flexiones y dominadas gratis para siempre.",
   "Entrenamiento auditivo por grados",
   "Entrenamiento auditivo que explica tus errores: una cadencia fija la tonalidad, suena una nota y nombras el grado; cada fallo recibe una línea de por qué. Sin conexión, sin cuenta.",
+  "Calca cualquier foto en papel",
+  "El móvil muestra la imagen sobre tu hoja: sigue las líneas con el lápiz y el contorno y las proporciones salen bien. Tus fotos o 12 contornos listos. Sin conexión, sin cuenta.",
 ];

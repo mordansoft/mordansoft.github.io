@@ -146,4 +146,6 @@ export default [
   "Cinco ramos, 47 degraus, cada um um exercício com uma meta que dá para conferir. Flexões e barras de graça para sempre.",
   "Percepção musical por graus",
   "Treino de percepção que explica seus erros: uma cadência define o tom, toca uma nota e você diz o grau — e cada erro ganha uma linha de explicação. Offline, sem conta.",
+  "Decalque qualquer foto no papel",
+  "O celular mostra a imagem por cima da folha: siga as linhas com o lápis e o contorno e as proporções saem certos. Suas fotos ou 12 contornos prontos. Offline, sem conta.",
 ];

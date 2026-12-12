@@ -146,4 +146,6 @@ export default [
   "Pięć gałęzi, 47 stopni, każdy to ćwiczenie z normą, którą da się sprawdzić. Pompki i podciągnięcia za darmo na zawsze.",
   "Kształcenie słuchu według stopni gamy",
   "Trening słuchu, który wyjaśnia błędy: kadencja ustala tonację, brzmi jeden dźwięk, a ty nazywasz stopień — każda pomyłka dostaje jedno zdanie wyjaśnienia. Offline, bez konta.",
+  "Odrysuj dowolne zdjęcie na papier",
+  "Telefon pokazuje obraz na kartce: prowadź ołówek po liniach, a kontur i proporcje wyjdą dobrze. Własne zdjęcia lub 12 gotowych konturów. Offline, bez konta.",
 ];

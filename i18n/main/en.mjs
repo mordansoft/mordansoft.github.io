@@ -146,4 +146,6 @@ export default [
   "Five branches, 47 steps, each one an exercise with a target you can check. Push-ups and pull-ups free forever.",
   "Ear training by scale degree",
   "Ear training that explains your mistakes: a cadence sets the key, one note plays, you name the degree — and every miss gets one line of why. Offline, no account.",
+  "Trace any photo onto paper",
+  "Your phone shows the picture on top of your paper: follow the lines with a pencil and get the outline and proportions right. Your own photos or 12 ready outlines. Offline, no account.",
 ];
