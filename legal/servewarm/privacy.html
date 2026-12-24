@@ -18,7 +18,7 @@
   <main class="container">
     <p class="breadcrumb"><a href="/">← MordanSoft</a></p>
     <h1>Privacy Policy</h1>
-    <p><strong>Servewarm</strong> is an app developed by MordanSoft that collects your recipes from websites, photos and text, and helps you cook from them. This policy explains what happens to your data. The short answer: your recipes stay on your device; if you agree, the text or photo of a recipe is sent to Google’s AI to be read; and we receive anonymous usage statistics and crash reports.</p>
+    <p><strong>Servewarm</strong> is an app developed by MordanSoft that collects your recipes from websites, photos and text, and helps you cook from them. This policy explains what happens to your data. The short answer: your recipes stay on your device; if you agree, the text or photo of a recipe is sent to an AI model run by Cloudflare to be read; and we receive anonymous usage statistics and crash reports.</p>
 
     <h2>No account, no servers of ours</h2>
     <p>Servewarm has no accounts and no sign-up, and we run no server that stores your recipes. We never ask for your name, phone number, location or contacts.</p>
@@ -27,11 +27,11 @@
     <p>Your recipes, the original text and photos they came from, folders, notes, shopping list, timers and settings are stored on your device only. We do not receive them and cannot see them.</p>
     <p>You can save a copy of all recipes to a file. You choose where that file goes, and we have no access to it. If backup is switched on in your phone (iCloud on iPhone, Google backup on Android), the system may include the app’s data in your own backup, which you control in your phone’s settings.</p>
 
-    <h2>AI import: what is sent to Google, and only if you agree</h2>
-    <p>Some recipes need AI to be sorted into ingredients and steps: photos and screenshots, pasted text, and web pages without recipe markup. For this the app uses <strong>Google Gemini through Firebase AI Logic</strong>, provided by Google.</p>
-    <p><strong>We ask first.</strong> Before the first AI import the app asks whether the recipe may be sent to Google. If you say no, nothing is sent, and websites with recipe markup, simple reading without AI and typing by hand still work. You can change your answer in Settings at any time.</p>
+    <h2>AI import: what is sent to Cloudflare, and only if you agree</h2>
+    <p>Some recipes need AI to be sorted into ingredients and steps: photos and screenshots, pasted text, and web pages without recipe markup. For this the app uses the open AI model <strong>Gemma</strong>, which runs on the servers of <strong>Cloudflare</strong> (the Workers AI service).</p>
+    <p><strong>We ask first.</strong> Before the first AI import the app asks whether the recipe may be sent to Cloudflare. If you say no, nothing is sent, and websites with recipe markup, simple reading without AI and typing by hand still work. You can change your answer in Settings at any time.</p>
     <p><strong>What is sent:</strong> the text of the recipe or page, or the photos you picked for this import. A photo is sent as it is, so if a card has a name or an address on it, that goes too. Please leave out pictures with personal details. The app sends no name, email or account with it.</p>
-    <p>Google processes this data to return the result, under its own terms for the service, and may keep it for a limited time to detect abuse. The request goes straight from your device to Google; we do not receive or store it.</p>
+    <p>The request goes to our small relay program, which also runs on Cloudflare’s servers. The relay checks that the request comes from the app, passes it to the AI and returns the answer. It does not save or log the recipe text, the photos or the answers. It uses your IP address only to limit the number of requests per minute. Cloudflare processes this data as our service provider, on servers that may be outside your country, and states that it does not use it to train AI models.</p>
     <p>To make sure that requests come from the real app, <strong>Firebase App Check</strong> uses Apple’s App Attest or DeviceCheck, or Google’s Play Integrity. These services check the app and the device, not who you are.</p>
 
     <h2>Websites you import from</h2>
