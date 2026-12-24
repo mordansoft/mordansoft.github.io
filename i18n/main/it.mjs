@@ -148,4 +148,6 @@ export default [
   "Ear training che spiega gli errori: una cadenza fissa la tonalità, suona una nota e tu ne dici il grado — ogni errore ha una riga di spiegazione. Offline, senza account.",
   "Ricalca qualsiasi foto su carta",
   "Il telefono mostra l’immagine sopra il foglio: segui le linee con la matita e contorno e proporzioni vengono giusti. Le tue foto o 12 contorni pronti. Offline, senza account.",
+  "Solitari e giochi con avversari",
+  "Più di 10 giochi di carte in un’app: solitari, Hearts, Spades, Durak, Thousand e altri. Dopo la partita scopri tutte le mani e controlla la distribuzione. Offline, senza account.",
 ];

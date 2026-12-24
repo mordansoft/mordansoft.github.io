@@ -148,4 +148,6 @@ export default [
   "Entrenamiento auditivo que explica tus errores: una cadencia fija la tonalidad, suena una nota y nombras el grado; cada fallo recibe una línea de por qué. Sin conexión, sin cuenta.",
   "Calca cualquier foto en papel",
   "El móvil muestra la imagen sobre tu hoja: sigue las líneas con el lápiz y el contorno y las proporciones salen bien. Tus fotos o 12 contornos listos. Sin conexión, sin cuenta.",
+  "Solitarios y juegos con rivales",
+  "Más de 10 juegos de cartas en una app: solitarios, Hearts, Spades, Durak, Thousand y más. Al terminar, descubre todas las manos y comprueba el reparto. Sin conexión, sin cuenta.",
 ];

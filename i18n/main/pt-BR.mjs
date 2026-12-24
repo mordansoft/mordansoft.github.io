@@ -148,4 +148,6 @@ export default [
   "Treino de percepção que explica seus erros: uma cadência define o tom, toca uma nota e você diz o grau — e cada erro ganha uma linha de explicação. Offline, sem conta.",
   "Decalque qualquer foto no papel",
   "O celular mostra a imagem por cima da folha: siga as linhas com o lápis e o contorno e as proporções saem certos. Suas fotos ou 12 contornos prontos. Offline, sem conta.",
+  "Paciências e jogos com oponentes",
+  "Mais de 10 jogos de cartas em um app: paciências, Hearts, Spades, Durak, Thousand e outros. Depois da partida, abra todas as mãos e confira a distribuição. Offline, sem conta.",
 ];

@@ -148,4 +148,6 @@ export default [
   "Hatalarınızı açıklayan kulak eğitimi: bir kadans tonu kurar, tek bir nota çalar, siz dereceyi söylersiniz — her hatanın nedeni tek satırla açıklanır. Çevrimdışı, hesap gerekmez.",
   "Her fotoğrafı kâğıda geçir",
   "Telefon resmi kâğıdının tam üstünde gösterir: çizgileri kalemle takip et, hatlar ve oranlar doğru çıksın. Kendi fotoğrafların ya da 12 hazır taslak. Çevrimdışı, hesap yok.",
+  "Solitaire ve rakipli kart oyunları",
+  "Tek uygulamada 10’dan fazla kart oyunu: solitaire, Hearts, Spades, Durak, Thousand ve diğerleri. Oyundan sonra tüm elleri açın ve dağıtımı kontrol edin. Çevrimdışı, hesapsız.",
 ];

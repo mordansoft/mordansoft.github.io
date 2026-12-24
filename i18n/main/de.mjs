@@ -148,4 +148,6 @@ export default [
   "Gehörtraining, das Fehler erklärt: Eine Kadenz legt die Tonart fest, ein Ton erklingt, Sie nennen die Stufe – und jeder Fehler bekommt eine Zeile Erklärung. Offline, ohne Konto.",
   "Jedes Foto aufs Papier abpausen",
   "Dein Handy zeigt das Bild direkt über dem Papier: Fahre die Linien mit dem Bleistift nach, und Umriss und Proportionen stimmen. Eigene Fotos oder 12 fertige Umrisse. Offline, ohne Konto.",
+  "Patiencen und Kartenspiele",
+  "Mehr als 10 Kartenspiele in einer App: Patiencen, Hearts, Spades, Durak, Tausend und weitere. Nach der Partie alle Blätter aufdecken und das Austeilen prüfen. Offline, ohne Konto.",
 ];

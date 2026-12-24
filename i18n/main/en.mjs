@@ -148,4 +148,6 @@ export default [
   "Ear training that explains your mistakes: a cadence sets the key, one note plays, you name the degree — and every miss gets one line of why. Offline, no account.",
   "Trace any photo onto paper",
   "Your phone shows the picture on top of your paper: follow the lines with a pencil and get the outline and proportions right. Your own photos or 12 ready outlines. Offline, no account.",
+  "Solitaire and card games with opponents",
+  "More than 10 card games in one app: solitaire, Hearts, Spades, Durak, Thousand and more. After the game, open every hand and check how it was dealt. Offline, no account.",
 ];

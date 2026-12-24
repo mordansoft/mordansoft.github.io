@@ -148,4 +148,6 @@ export default [
   "Un entraînement de l’oreille qui explique vos erreurs : une cadence pose la tonalité, une note sonne, vous nommez le degré — et chaque erreur reçoit une ligne d’explication. Hors ligne, sans compte.",
   "Décalquez n’importe quelle photo",
   "Le téléphone affiche l’image par-dessus votre feuille : suivez les lignes au crayon, le contour et les proportions sont justes. Vos photos ou 12 contours prêts. Hors ligne, sans compte.",
+  "Solitaires et jeux avec adversaires",
+  "Plus de 10 jeux de cartes dans une seule app : solitaires, Hearts, Spades, Durak, Thousand et d’autres. Après la partie, dévoilez toutes les mains et vérifiez la donne. Hors ligne, sans compte.",
 ];

@@ -148,4 +148,6 @@ export default [
   "Trening słuchu, który wyjaśnia błędy: kadencja ustala tonację, brzmi jeden dźwięk, a ty nazywasz stopień — każda pomyłka dostaje jedno zdanie wyjaśnienia. Offline, bez konta.",
   "Odrysuj dowolne zdjęcie na papier",
   "Telefon pokazuje obraz na kartce: prowadź ołówek po liniach, a kontur i proporcje wyjdą dobrze. Własne zdjęcia lub 12 gotowych konturów. Offline, bez konta.",
+  "Pasjanse i gry z przeciwnikami",
+  "Ponad 10 gier karcianych w jednej aplikacji: pasjanse, Kierki, Spades, Dureń, Tysiąc i inne. Po partii odkryj wszystkie karty i sprawdź rozdanie. Offline, bez konta.",
 ];
