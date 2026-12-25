@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mordansoft.happyguys",
+      "sha256_cert_fingerprints": [
+        "2A:53:6F:1F:03:AB:60:EC:1D:3F:11:EB:C4:EF:2A:1C:80:B4:33:17:ED:15:09:10:17:C8:40:24:CF:2E:8C:71"
+      ]
+    }
+  }
+]
