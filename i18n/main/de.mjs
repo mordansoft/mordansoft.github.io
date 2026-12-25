@@ -150,4 +150,6 @@ export default [
   "Dein Handy zeigt das Bild direkt über dem Papier: Fahre die Linien mit dem Bleistift nach, und Umriss und Proportionen stimmen. Eigene Fotos oder 12 fertige Umrisse. Offline, ohne Konto.",
   "Patiencen und Kartenspiele",
   "Mehr als 10 Kartenspiele in einer App: Patiencen, Hearts, Spades, Durak, Tausend und weitere. Nach der Partie alle Blätter aufdecken und das Austeilen prüfen. Offline, ohne Konto.",
+  "Sudoku mit erklärenden Tipps",
+  "Festgefahren? Der Tipp zeigt, wo du hinschauen musst, erklärt warum und nennt erst dann den Zug. Decks vom leichten Hasen bis zum schweren Ass, dazu jeden Tag eine neue Karte. Offline, ohne Konto.",
 ];

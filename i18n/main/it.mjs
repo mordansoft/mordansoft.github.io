@@ -150,4 +150,6 @@ export default [
   "Il telefono mostra l’immagine sopra il foglio: segui le linee con la matita e contorno e proporzioni vengono giusti. Le tue foto o 12 contorni pronti. Offline, senza account.",
   "Solitari e giochi con avversari",
   "Più di 10 giochi di carte in un’app: solitari, Hearts, Spades, Durak, Thousand e altri. Dopo la partita scopri tutte le mani e controlla la distribuzione. Offline, senza account.",
+  "Sudoku con aiuti che spiegano",
+  "Bloccato? L’aiuto mostra dove guardare, spiega perché e solo dopo dà la mossa. Mazzi dalla facile Lepre al difficile Asso e una carta nuova ogni giorno. Offline, senza account.",
 ];

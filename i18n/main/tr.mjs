@@ -150,4 +150,6 @@ export default [
   "Telefon resmi kâğıdının tam üstünde gösterir: çizgileri kalemle takip et, hatlar ve oranlar doğru çıksın. Kendi fotoğrafların ya da 12 hazır taslak. Çevrimdışı, hesap yok.",
   "Solitaire ve rakipli kart oyunları",
   "Tek uygulamada 10’dan fazla kart oyunu: solitaire, Hearts, Spades, Durak, Thousand ve diğerleri. Oyundan sonra tüm elleri açın ve dağıtımı kontrol edin. Çevrimdışı, hesapsız.",
+  "Açıklamalı ipuçlarıyla sudoku",
+  "Takıldınız mı? İpucu önce nereye bakacağınızı gösterir, nedenini açıklar, hamleyi ancak sonra verir. Kolay Tavşan’dan zor As’a desteler ve her gün yeni bir kart. Çevrimdışı, hesapsız.",
 ];

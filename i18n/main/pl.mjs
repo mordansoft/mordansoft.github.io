@@ -150,4 +150,6 @@ export default [
   "Telefon pokazuje obraz na kartce: prowadź ołówek po liniach, a kontur i proporcje wyjdą dobrze. Własne zdjęcia lub 12 gotowych konturów. Offline, bez konta.",
   "Pasjanse i gry z przeciwnikami",
   "Ponad 10 gier karcianych w jednej aplikacji: pasjanse, Kierki, Spades, Dureń, Tysiąc i inne. Po partii odkryj wszystkie karty i sprawdź rozdanie. Offline, bez konta.",
+  "Sudoku z wyjaśnieniem ruchów",
+  "Utknąłeś? Podpowiedź pokaże, gdzie patrzeć, wyjaśni dlaczego i dopiero potem poda ruch. Talie od łatwego Zająca po trudnego Asa i nowa karta każdego dnia. Offline, bez konta.",
 ];

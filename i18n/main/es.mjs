@@ -150,4 +150,6 @@ export default [
   "El móvil muestra la imagen sobre tu hoja: sigue las líneas con el lápiz y el contorno y las proporciones salen bien. Tus fotos o 12 contornos listos. Sin conexión, sin cuenta.",
   "Solitarios y juegos con rivales",
   "Más de 10 juegos de cartas en una app: solitarios, Hearts, Spades, Durak, Thousand y más. Al terminar, descubre todas las manos y comprueba el reparto. Sin conexión, sin cuenta.",
+  "Sudoku con pistas que explican",
+  "¿Te atascaste? La pista muestra dónde mirar, explica por qué y solo entonces da la jugada. Barajas desde la fácil Liebre hasta el difícil As y una carta nueva cada día. Sin conexión, sin cuenta.",
 ];

@@ -150,4 +150,6 @@ export default [
   "Your phone shows the picture on top of your paper: follow the lines with a pencil and get the outline and proportions right. Your own photos or 12 ready outlines. Offline, no account.",
   "Solitaire and card games with opponents",
   "More than 10 card games in one app: solitaire, Hearts, Spades, Durak, Thousand and more. After the game, open every hand and check how it was dealt. Offline, no account.",
+  "Sudoku with hints that explain",
+  "Stuck? The hint shows where to look, tells you why, and only then gives the move. Decks from easy Hare to hard Ace, and a new card every day. Offline, no account.",
 ];

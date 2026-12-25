@@ -59,6 +59,7 @@ for (const L of live) {
     if (existsSync(`${ROOT}${L.dir}/toneladder/index.html`)) h = h.replace(/href="\/toneladder\/"/g, `href="/${L.dir}/toneladder/"`);
     if (existsSync(`${ROOT}${L.dir}/pencilcast/index.html`)) h = h.replace(/href="\/pencilcast\/"/g, `href="/${L.dir}/pencilcast/"`);
     if (existsSync(`${ROOT}${L.dir}/foxandace/index.html`)) h = h.replace(/href="\/foxandace\/"/g, `href="/${L.dir}/foxandace/"`);
+    if (existsSync(`${ROOT}${L.dir}/rowandbox/index.html`)) h = h.replace(/href="\/rowandbox\/"/g, `href="/${L.dir}/rowandbox/"`);
     h = h.replace(/href="\/services\/app-data-review\/"/g, `href="/${L.dir}/services/app-data-review/"`);
   }
   const outDir = L.dir ? `${ROOT}${L.dir}` : ROOT.replace(/\/$/, '');
