@@ -1,5 +1,5 @@
 // Rowandbox — English master. Strings in template order; every other language has the same count.
-// Canon: store texts /Volumes/Shared/Shared/Media/Rowandbox/1.0.0/texts.md. App languages: the 12 of MORS.
+// Canon: store texts /Volumes/Shared/Shared/Media/Rowandbox/1.0.0/texts.md. App languages in 1.0.0: en, ru; from 1.1.0 — 12, then change the "English · Русский" line.
 // Do not write: X-Wing, bet, chips, brain training, free, the exact number of levels.
 export default [
   "Rowandbox — sudoku with hints that explain every move &middot; MordanSoft",
@@ -14,7 +14,7 @@ export default [
   "No account",
   "no ads",
   "works offline",
-  "12 languages",
+  "English · Русский",
   "en",
   "// What it does",
   "Understand the move, don’t just copy the digit",

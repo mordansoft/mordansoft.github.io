@@ -12,7 +12,7 @@ export default [
   "Hesap yok",
   "reklamsız",
   "internetsiz çalışır",
-  "12 dil",
+  "English · Русский",
   "tr",
   "// Ne yapar",
   "Rakamı kopyalamayın, hamleyi anlayın",

@@ -12,7 +12,7 @@ export default [
   "Sin cuenta",
   "sin anuncios",
   "funciona sin conexión",
-  "12 idiomas",
+  "English · Русский",
   "es",
   "// Qué hace",
   "Entiende la jugada, no solo copies el número",

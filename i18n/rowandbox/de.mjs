@@ -12,7 +12,7 @@ export default [
   "Ohne Konto",
   "ohne Werbung",
   "funktioniert offline",
-  "12 Sprachen",
+  "English · Русский",
   "de",
   "// Was die App kann",
   "Versteh den Zug, statt nur die Zahl einzutragen",

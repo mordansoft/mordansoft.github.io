@@ -1369,198 +1369,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mordansoft.com/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/uk/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/ru/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/de/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/es/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/fr/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/it/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/pt-br/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/pl/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/tr/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/ja/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mordansoft.com/ko/rowandbox/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mordansoft.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/"/>
@@ -1751,5 +1559,197 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/"/>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/uk/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/ru/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/de/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/es/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/fr/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/it/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/pt-br/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/pl/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/tr/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/ja/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mordansoft.com/ko/rowandbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mordansoft.com/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mordansoft.com/de/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mordansoft.com/es/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mordansoft.com/it/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/rowandbox/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/rowandbox/"/>
+    <priority>0.8</priority>
   </url>
 </urlset>

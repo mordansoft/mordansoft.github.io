@@ -12,7 +12,7 @@ export default [
   "Senza account",
   "senza pubblicità",
   "funziona offline",
-  "12 lingue",
+  "English · Русский",
   "it",
   "// Che cosa fa",
   "Capisci la mossa, non copiare solo il numero",

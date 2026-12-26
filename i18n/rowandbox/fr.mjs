@@ -12,7 +12,7 @@ export default [
   "Sans compte",
   "sans publicité",
   "fonctionne hors ligne",
-  "12 langues",
+  "English · Русский",
   "fr",
   "// Ce que fait l’app",
   "Comprenez le coup, ne recopiez pas juste le chiffre",
