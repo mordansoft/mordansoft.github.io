@@ -42,7 +42,8 @@ const built = [];
 for (const L of live) {
   const T = L.code === 'en' ? EN : (await import(`../i18n/main/${L.code}.mjs`)).default;
   if (T.length !== EN.length) throw new Error(`main/${L.code}: ${T.length} strings, en has ${EN.length}`);
-  let h = tpl.replace(/\{\{(\d+)\}\}/g, (_, n) => T[+n]).replaceAll('{{slogan}}', slogan(L.code));
+  let h = tpl.replace(/\{\{(\d+)\}\}/g, (_, n) => T[+n]).replaceAll('{{slogan}}', slogan(L.code))
+    .replaceAll('{{devMore}}', (await import(`../i18n/services-development/${L.code}.mjs`)).default.more);
   h = head(h, L);
   h = h.replace(/(<link rel="canonical" href=")[^"]*(">)/, `$1${urlOf(L)}$2`)
     .replace(/(<meta property="og:url" content=")[^"]*(">)/, `$1${urlOf(L)}$2`)
@@ -61,6 +62,7 @@ for (const L of live) {
     if (existsSync(`${ROOT}${L.dir}/pencilcast/index.html`)) h = h.replace(/href="\/pencilcast\/"/g, `href="/${L.dir}/pencilcast/"`);
     if (existsSync(`${ROOT}${L.dir}/foxandace/index.html`)) h = h.replace(/href="\/foxandace\/"/g, `href="/${L.dir}/foxandace/"`);
     if (existsSync(`${ROOT}${L.dir}/rowandbox/index.html`)) h = h.replace(/href="\/rowandbox\/"/g, `href="/${L.dir}/rowandbox/"`);
+    h = h.replace(/href="\/services\/development\/"/g, `href="/${L.dir}/services/development/"`);
     h = h.replace(/href="\/services\/app-data-review\/"/g, `href="/${L.dir}/services/app-data-review/"`);
   }
   const outDir = L.dir ? `${ROOT}${L.dir}` : ROOT.replace(/\/$/, '');

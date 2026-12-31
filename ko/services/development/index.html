@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/brand/logo-tile.svg">
+  <title>앱·웹사이트 턴키 제작 — MordanSoft</title>
+  <meta name="description" content="모바일 앱과 웹사이트를 만들고, 공개하고, 이미 있는 프로젝트를 지원합니다. 가격과 기간은 작업 전에 알려 드립니다.">
+  <link rel="canonical" href="https://mordansoft.com/ko/services/development/">
+  <link rel="alternate" hreflang="en" href="https://mordansoft.com/services/development/">
+  <link rel="alternate" hreflang="uk" href="https://mordansoft.com/uk/services/development/">
+  <link rel="alternate" hreflang="ru" href="https://mordansoft.com/ru/services/development/">
+  <link rel="alternate" hreflang="de" href="https://mordansoft.com/de/services/development/">
+  <link rel="alternate" hreflang="es" href="https://mordansoft.com/es/services/development/">
+  <link rel="alternate" hreflang="fr" href="https://mordansoft.com/fr/services/development/">
+  <link rel="alternate" hreflang="it" href="https://mordansoft.com/it/services/development/">
+  <link rel="alternate" hreflang="pt-BR" href="https://mordansoft.com/pt-br/services/development/">
+  <link rel="alternate" hreflang="pl" href="https://mordansoft.com/pl/services/development/">
+  <link rel="alternate" hreflang="tr" href="https://mordansoft.com/tr/services/development/">
+  <link rel="alternate" hreflang="ja" href="https://mordansoft.com/ja/services/development/">
+  <link rel="alternate" hreflang="ko" href="https://mordansoft.com/ko/services/development/">
+  <link rel="alternate" hreflang="x-default" href="https://mordansoft.com/services/development/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MordanSoft">
+  <meta property="og:title" content="앱·웹사이트 턴키 제작 — MordanSoft">
+  <meta property="og:description" content="모바일 앱과 웹사이트를 만들고, 공개하고, 이미 있는 프로젝트를 지원합니다. 가격과 기간은 작업 전에 알려 드립니다.">
+  <meta property="og:url" content="https://mordansoft.com/ko/services/development/">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+
+  <!-- MordanSoft Design System -->
+  <link rel="stylesheet" href="/_ds/mordansoft-design-system-7351f888-c996-4acc-8aa6-e3cd4b4e66b4/tokens/fonts.css">
+  <link rel="stylesheet" href="/_ds/mordansoft-design-system-7351f888-c996-4acc-8aa6-e3cd4b4e66b4/tokens/colors.css">
+  <link rel="stylesheet" href="/_ds/mordansoft-design-system-7351f888-c996-4acc-8aa6-e3cd4b4e66b4/tokens/typography.css">
+  <link rel="stylesheet" href="/_ds/mordansoft-design-system-7351f888-c996-4acc-8aa6-e3cd4b4e66b4/tokens/spacing.css">
+  <link rel="stylesheet" href="/_ds/mordansoft-design-system-7351f888-c996-4acc-8aa6-e3cd4b4e66b4/tokens/elevation.css">
+  <link rel="stylesheet" href="/_ds/mordansoft-design-system-7351f888-c996-4acc-8aa6-e3cd4b4e66b4/tokens/base.css">
+  <link rel="stylesheet" href="/_ds/mordansoft-design-system-7351f888-c996-4acc-8aa6-e3cd4b4e66b4/components/core/core.css">
+
+  <!-- Lucide icons -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <style>
+    /* ── Topbar ─────────────────────────────────────────── */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: color-mix(in oklch, var(--surface) 85%, transparent);
+      backdrop-filter: saturate(140%) blur(14px);
+      -webkit-backdrop-filter: saturate(140%) blur(14px);
+      border-bottom: 1px solid var(--border-faint);
+    }
+    .topbar__inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .brand { display: inline-flex; align-items: center; gap: var(--space-3); color: var(--text-primary); text-decoration: none; }
+    .brand:hover { text-decoration: none; }
+    .brand__mark { width: 28px; height: 28px; display: inline-flex; color: var(--text-primary); flex: none; }
+    .brand__mark svg { width: 100%; height: 100%; }
+    .brand__name { font-weight: 600; font-size: 1.0625rem; letter-spacing: -0.02em; color: var(--text-primary); }
+    .brand__name b { font-weight: 400; }
+    .topbar__tag { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--text-muted); }
+
+    /* ── Detail hero ────────────────────────────────────── */
+    .detail-hero { position: relative; isolation: isolate; overflow: hidden; padding: var(--space-16) 0 var(--space-20); }
+    .detail-hero__wash {
+      position: absolute; border-radius: 50%; filter: blur(90px); z-index: -1; pointer-events: none;
+      width: 560px; height: 560px; top: -180px; right: -140px; opacity: 0.40;
+      background: radial-gradient(circle, var(--ember-400), transparent 66%);
+    }
+    .detail-hero__wash--b {
+      right: auto; left: -200px; top: 120px; width: 460px; height: 460px; opacity: 0.26;
+      background: radial-gradient(circle, var(--plane-3), transparent 70%);
+    }
+    .detail__back {
+      display: inline-flex; align-items: center; gap: var(--space-2);
+      margin-bottom: var(--space-8); font-size: var(--text-sm);
+    }
+    .detail-hero__grid { display: grid; grid-template-columns: 1fr; gap: var(--space-12); align-items: center; }
+    .detail__tile { width: 68px; height: 68px; border-radius: var(--radius-xl); overflow: hidden; display: block; box-shadow: var(--shadow-md); }
+    .detail__tile img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .detail__title {
+      margin: var(--space-5) 0 0; font-size: var(--text-display-lg); font-weight: 700;
+      letter-spacing: var(--tracking-tightest); line-height: var(--leading-display); color: var(--text-primary);
+    }
+    .detail__tagline { margin: var(--space-3) 0 0; font-size: var(--text-lead); color: var(--text-secondary); line-height: var(--leading-snug); max-width: 44ch; }
+    .detail__blurb { margin: var(--space-5) 0 0; font-size: var(--text-base); color: var(--text-secondary); line-height: var(--leading-normal); max-width: 52ch; }
+    .detail__tags { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-6); }
+    .detail__cta { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-8); }
+    .detail__specs { display: flex; flex-wrap: wrap; gap: var(--space-5); margin-top: var(--space-6); font-family: var(--font-mono); font-size: var(--text-xs); color: var(--text-muted); }
+    .detail__specs b { color: var(--text-secondary); font-weight: 500; }
+
+    /* phone mock stack */
+    .detail-hero__mock { position: relative; display: flex; justify-content: center; min-height: 420px; }
+    .phone {
+      position: relative; width: 232px; flex: none; border-radius: 36px; padding: 8px;
+      background: linear-gradient(160deg, #2c2c2e, #1a1a1c);
+      box-shadow: var(--shadow-xl), 0 0 0 1px rgba(0,0,0,0.4);
+    }
+    .phone img { display: block; width: 100%; border-radius: 29px; }
+    .phone--a { z-index: 2; transform: rotate(-3deg); }
+    .phone--b { position: absolute; top: 40px; left: 50%; z-index: 1; width: 200px; transform: translateX(2%) rotate(8deg); opacity: 0.96; }
+    .detail-hero__facet {
+      position: absolute; z-index: 3; width: 62px; height: 62px; left: 6%; bottom: 4%;
+      border-radius: var(--radius-lg); background: linear-gradient(150deg, var(--ember-400), var(--ember-600));
+      box-shadow: var(--glow-accent); transform: rotate(12deg);
+    }
+
+    /* ── Sections ───────────────────────────────────────── */
+    .section { padding: var(--section-y) 0; border-bottom: 1px solid var(--border-faint); }
+    .section:last-of-type { border-bottom: none; }
+    .section__head { margin-bottom: var(--space-10); display: flex; flex-direction: column; gap: var(--space-3); max-width: 640px; }
+    .section__title { font-size: var(--text-h1); font-weight: 600; letter-spacing: var(--tracking-tighter); color: var(--text-primary); }
+
+    .detail-features { display: grid; grid-template-columns: 1fr; gap: var(--space-5); }
+    .feature { display: flex; gap: var(--space-4); align-items: flex-start; }
+    .feature__icon { width: 40px; height: 40px; border-radius: var(--radius-md); flex: none; display: grid; place-items: center; background: var(--accent-subtle); color: var(--accent-text); }
+    .feature__title { font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); margin: 0 0 var(--space-2); }
+    .feature__text { font-size: var(--text-base); color: var(--text-secondary); line-height: var(--leading-normal); margin: 0; }
+
+    /* ── Closing ────────────────────────────────────────── */
+    .detail-close { text-align: center; }
+    .detail-close__title { font-size: var(--text-h1); font-weight: 700; letter-spacing: var(--tracking-tighter); color: var(--text-primary); margin: 0; }
+    .detail-close__text { font-size: var(--text-lead); color: var(--text-secondary); line-height: var(--leading-normal); margin: var(--space-5) auto var(--space-8); max-width: 48ch; }
+
+    /* ── Footer ─────────────────────────────────────────── */
+    .site-footer { background: var(--surface-elevated); border-top: 1px solid var(--border); padding: var(--space-12) 0 var(--space-16); }
+    .footer-inner { display: flex; justify-content: space-between; gap: var(--space-10); flex-wrap: wrap; }
+    .footer-brand { display: flex; align-items: flex-start; gap: var(--space-3); }
+    .footer-brand__mark { width: 32px; height: 32px; flex: none; color: var(--text-primary); }
+    .footer-brand__mark svg { width: 100%; height: 100%; }
+    .footer-brand__name { font-weight: 600; font-size: 1rem; letter-spacing: -0.015em; color: var(--text-primary); }
+    .footer-brand__name b { font-weight: 400; }
+    .footer-brand__slogan { font-size: var(--text-sm); color: var(--text-secondary); margin-top: var(--space-1); }
+    .footer-copy { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--text-muted); margin-top: var(--space-2); }
+    .footer-legal h4 { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 500; text-transform: uppercase; letter-spacing: 0.10em; color: var(--text-muted); margin: 0 0 var(--space-3) 0; }
+    .footer-legal a { display: block; font-size: var(--text-sm); color: var(--text-secondary); text-decoration: none; padding: var(--space-1) 0; }
+    .footer-legal a:hover { color: var(--accent-text); text-decoration: none; }
+
+    /* ── Shots strip ───────────────────────────────────── */
+    .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); align-items: start; }
+    .shots .phone { width: 100%; }
+
+    /* ── Case study ─────────────────────────────────────── */
+    .case-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-6); }
+    .case-block__label { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 500; text-transform: uppercase; letter-spacing: 0.10em; color: var(--text-muted); margin: 0 0 var(--space-3) 0; }
+    .case-block__text { font-size: var(--text-base); color: var(--text-secondary); line-height: var(--leading-normal); margin: 0; }
+    .case-block__text + .case-block__text { margin-top: var(--space-3); }
+    .case-stack { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+
+    /* ── Reveal ─────────────────────────────────────────── */
+    @media (prefers-reduced-motion: no-preference) {
+      .js-reveal { opacity: 0; transform: translateY(16px); transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out); }
+      .js-reveal.is-in { opacity: 1; transform: none; }
+      .js-reveal[data-delay="1"] { transition-delay: 80ms; }
+      .js-reveal[data-delay="2"] { transition-delay: 160ms; }
+    }
+
+    /* ── Responsive ─────────────────────────────────────── */
+    @media (min-width: 720px) { .detail-features { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 900px) { .detail-hero { padding: var(--space-20) 0 var(--space-24); } .detail-hero__grid { grid-template-columns: 1.05fr 0.95fr; } }
+    @media (max-width: 860px) { .phone--b, .detail-hero__facet { display: none; } .detail-hero__wash { opacity: 0.24; } }
+    @media (max-width: 900px) { .shots { grid-template-columns: repeat(2, 1fr); gap: var(--space-5); } }
+    @media (max-width: 560px) { .shots { grid-template-columns: 1fr; max-width: 300px; margin-inline: auto; } }
+    @media (max-width: 720px) {
+      .ms-container { padding-left: var(--space-5); padding-right: var(--space-5); }
+      .detail-hero { padding: var(--space-10) 0 var(--space-12); }
+      .detail__back { margin-bottom: var(--space-6); }
+      .detail-hero__grid { gap: var(--space-10); }
+      .detail__title { font-size: clamp(2.25rem, 11vw, 3rem); }
+      .detail__tagline { font-size: 1.0625rem; max-width: none; }
+      .detail__blurb { font-size: 1rem; max-width: none; }
+      .detail__tile { width: 60px; height: 60px; }
+      .detail-hero__mock { min-height: 0; }
+      .phone { width: min(210px, 60vw); }
+      .detail__cta { gap: var(--space-3); }
+      .detail__cta .ms-btn { min-height: 46px; }
+      .section { padding: var(--space-12) 0; }
+      .section__head { margin-bottom: var(--space-8); }
+      .section__title, .detail-close__title { font-size: clamp(1.5rem, 6.5vw, 2rem); }
+      .detail-close__text { font-size: 1.0625rem; }
+      .footer-inner { gap: var(--space-8); }
+      .footer-legal a { padding: var(--space-2) 0; }
+    }
+    @media (max-width: 420px) {
+      .detail-hero__wash--b { display: none; }
+      .detail__cta .ms-btn { width: 100%; justify-content: center; }
+      .feature { gap: var(--space-3); }
+    }
+    @media (max-width: 560px) { .topbar__tag { display: none; } .footer-inner { flex-direction: column; } }
+    .store-badges { display: inline-flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+    .store-badges--lg { gap: var(--space-4); }
+    .store-badge { display: inline-flex; height: 48px; border-radius: 8px; transition: transform .15s ease, opacity .15s ease; text-decoration: none; }
+    .store-badges--lg .store-badge { height: 56px; }
+    .store-badge:hover { transform: translateY(-1px); opacity: .9; text-decoration: none; }
+    .store-badge img { height: 100%; width: auto; display: block; }
+  
+    /* ── Service page ───────────────────────────────────── */
+    .cover-frame { width: 100%; max-width: 560px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-xl); border: 1px solid var(--border-faint); }
+    .cover-frame img { display: block; width: 100%; height: auto; }
+    .packages { display: grid; grid-template-columns: 1fr; gap: var(--space-5); }
+    .pkg { display: flex; flex-direction: column; gap: var(--space-3); }
+    .pkg--featured { border-color: var(--accent); box-shadow: var(--shadow-md); }
+    .pkg__tier { font-family: var(--font-mono); font-size: var(--text-xs); text-transform: uppercase; letter-spacing: 0.10em; color: var(--text-muted); margin: 0; }
+    .pkg__name { font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); margin: 0; }
+    .pkg__price { font-size: var(--text-h2); font-weight: 700; letter-spacing: var(--tracking-tighter); color: var(--text-primary); margin: 0; }
+    .pkg__text { font-size: var(--text-base); color: var(--text-secondary); line-height: var(--leading-normal); margin: 0; flex: 1; }
+    .pkg__meta { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--text-muted); }
+    .terms { display: grid; grid-template-columns: 1fr; gap: var(--space-5); }
+    .placeholder { border: 1px dashed var(--border-strong); border-radius: var(--radius-lg); padding: var(--space-10) var(--space-6); text-align: center; color: var(--text-muted); font-family: var(--font-mono); font-size: var(--text-sm); }
+    .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-5); counter-reset: step; max-width: 720px; }
+    .steps li { display: flex; gap: var(--space-4); align-items: flex-start; font-size: var(--text-base); color: var(--text-secondary); line-height: var(--leading-normal); }
+    .steps li::before { counter-increment: step; content: counter(step); flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-subtle); color: var(--accent-text); font-family: var(--font-mono); font-size: var(--text-sm); font-weight: 600; }
+    .faq { max-width: 720px; display: flex; flex-direction: column; }
+    .faq details { border-bottom: 1px solid var(--border); padding: var(--space-5) 0; }
+    .faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: var(--space-4); font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; font-family: var(--font-mono); color: var(--text-muted); }
+    .faq details[open] summary::after { content: "–"; }
+    .faq p { margin: var(--space-3) 0 0; font-size: var(--text-base); color: var(--text-secondary); line-height: var(--leading-normal); }
+    @media (min-width: 900px) { .packages { grid-template-columns: repeat(3, 1fr); } .terms { grid-template-columns: 1fr 1fr; } }
+    .lang-switch { position: relative; margin-left: var(--space-4); display: inline-block; }
+    .lang-switch > summary { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--text-secondary); background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-sm, 6px); padding: 4px 10px; cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 6px; user-select: none; }
+    .lang-switch > summary::-webkit-details-marker { display: none; }
+    .lang-switch > summary::marker { content: ''; }
+    .lang-switch > summary:hover { color: var(--text-primary); border-color: var(--border-strong); }
+    .lang-switch[open] > summary { border-color: var(--accent); color: var(--text-primary); }
+    .lang-switch__menu { position: absolute; right: 0; top: calc(100% + 4px); margin: 0; padding: 4px; list-style: none; background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-sm, 6px); box-shadow: var(--shadow-lg); min-width: 220px; max-height: 360px; overflow-y: auto; z-index: 100; }
+    .lang-switch__menu li { margin: 0; }
+    .lang-switch__menu a { display: flex; align-items: center; gap: 10px; padding: 6px 10px; font-family: var(--font-sans); font-size: var(--text-sm); color: var(--text-primary); text-decoration: none; border-radius: var(--radius-xs); }
+    .lang-switch__menu a:hover { background: var(--plane-2); text-decoration: none; }
+    .lang-switch__menu a[aria-current="page"] { color: var(--accent-text); font-weight: 500; }
+    .lang-switch__flag { font-size: 15px; line-height: 1; flex: none; }
+    .topbar__right { display: inline-flex; align-items: center; }
+    /* ── App development page ───────────────────────────── */
+    .pkg__list { margin: 0; padding-left: 1.1em; font-size: var(--text-base); color: var(--text-secondary); line-height: var(--leading-normal); flex: 1; }
+    .pkg__list li + li { margin-top: var(--space-1); }
+    .nope { border-left: 3px solid var(--accent); }
+    .proof-badges { margin-top: var(--space-4); }
+    @media (min-width: 900px) { .terms--3 { grid-template-columns: repeat(3, 1fr); } }
+    /* ── Development page ───────────────────────────────── */
+    :lang(ko) { word-break: keep-all; }
+    :lang(ja) :is(h1, h2) { word-break: auto-phrase; }
+    .dev-title { max-width: 22ch; }
+    .ways { display: grid; grid-template-columns: 1fr; gap: var(--space-4); margin-top: var(--space-12); }
+    .way { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-5); background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-xl); color: var(--text-secondary); font-size: var(--text-sm); text-decoration: none; }
+    .way:hover { border-color: var(--accent); text-decoration: none; }
+    .way b { font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
+    .way__n { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--accent-text); }
+    .dark { background: var(--surface); color: var(--text-primary); }
+    .duo { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-12); align-items: center; }
+    .duo__title { margin: var(--space-3) 0 0; }
+    .duo__lead { margin: var(--space-4) 0 0; font-size: var(--text-lead); color: var(--text-secondary); line-height: var(--leading-normal); max-width: 46ch; }
+    .does { list-style: none; margin: var(--space-6) 0 0; padding: 0; display: grid; gap: var(--space-3); color: var(--text-secondary); }
+    .does li { display: flex; gap: var(--space-3); align-items: flex-start; line-height: var(--leading-normal); }
+    .does svg { width: 20px; height: 20px; flex: none; margin-top: 2px; color: var(--accent-text); }
+    .facts { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-10); margin: var(--space-8) 0 0; padding-top: var(--space-6); border-top: 1px solid var(--border); }
+    .facts dt { font-size: var(--text-sm); color: var(--text-muted); }
+    .facts dd { margin: var(--space-1) 0 0; font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
+    .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); max-width: 500px; margin-inline: auto; align-items: start; }
+    .dev-title + .detail__tagline { margin-top: var(--space-5); }
+    .pair .phone { width: 100%; }
+    .pair .phone + .phone { margin-top: var(--space-10); }
+    .pair .cap { grid-column: 1 / -1; }
+    .cap { margin: var(--space-4) 0 0; font-size: var(--text-sm); color: var(--text-muted); text-align: center; }
+    .browser { border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-xl); background: var(--surface-elevated); }
+    .browser__bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; font-family: var(--font-mono); font-size: var(--text-xs); color: var(--text-muted); }
+    .browser__bar i { width: 9px; height: 9px; border-radius: 50%; background: var(--border-strong); }
+    .browser__bar span { margin-left: var(--space-3); }
+    .browser img { display: block; width: 100%; height: auto; }
+    .works { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: var(--space-3) var(--space-8); }
+    .work { display: flex; align-items: center; gap: var(--space-4); padding: var(--space-3) 0; color: var(--text-secondary); font-size: var(--text-sm); text-decoration: none; }
+    .work:hover { text-decoration: none; } .work:hover b { color: var(--accent-text); }
+    .work img { width: 56px; height: 56px; border-radius: 13px; flex: none; }
+    .work b { display: block; font-size: var(--text-base); font-weight: 600; color: var(--text-primary); }
+    @media (min-width: 560px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 960px) { .works { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    [id] { scroll-margin-top: 60px; }
+    @media (min-width: 720px) { .ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (min-width: 900px) { .duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-16); } .duo--flip > :first-child { order: 2; } }
+    @media (max-width: 720px) { .pair .phone { padding: 5px; border-radius: 24px; } .pair .phone img { border-radius: 19px; } .duo__lead { font-size: 1.0625rem; } }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="ms-container topbar__inner">
+      <a class="brand" href="/ko/">
+        <span class="brand__mark">
+          <svg viewBox="0 0 79 67.5" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M0 67.5V33.5A21.5 21.5 0 0 1 21.5 12H25.5A21.5 21.5 0 0 1 47 33.5V67.5H32V33.5A6.5 6.5 0 0 0 25.5 27H21.5A6.5 6.5 0 0 0 15 33.5V67.5Z"></path><path fill="#E2622B" d="M35.914 9.132A21.5 21.5 0 0 1 53.5 0H57.5A21.5 21.5 0 0 1 79 21.5V67.5H64V21.5A6.5 6.5 0 0 0 57.5 15H53.5A6.5 6.5 0 0 0 47.572 18.834A26.5 26.5 0 0 0 35.914 9.132Z"></path></svg>
+        </span>
+        <span class="brand__name">Mordan<b>Soft</b></span>
+      </a>
+      <span class="topbar__right"><span class="topbar__tag">모바일 소프트웨어 스튜디오</span><details class="lang-switch"><summary aria-label="Language"><span class="lang-switch__flag" aria-hidden="true">🇰🇷</span><span>한국어</span></summary><ul class="lang-switch__menu"><li><a href="/services/development/" lang="en"><span class="lang-switch__flag" aria-hidden="true">🇬🇧</span><span>English</span></a></li><li><a href="/uk/services/development/" lang="uk"><span class="lang-switch__flag" aria-hidden="true">🇺🇦</span><span>Українська</span></a></li><li><a href="/ru/services/development/" lang="ru"><span class="lang-switch__flag" aria-hidden="true">🇷🇺</span><span>Русский</span></a></li><li><a href="/de/services/development/" lang="de"><span class="lang-switch__flag" aria-hidden="true">🇩🇪</span><span>Deutsch</span></a></li><li><a href="/es/services/development/" lang="es"><span class="lang-switch__flag" aria-hidden="true">🇪🇸</span><span>Español</span></a></li><li><a href="/fr/services/development/" lang="fr"><span class="lang-switch__flag" aria-hidden="true">🇫🇷</span><span>Français</span></a></li><li><a href="/it/services/development/" lang="it"><span class="lang-switch__flag" aria-hidden="true">🇮🇹</span><span>Italiano</span></a></li><li><a href="/pt-br/services/development/" lang="pt-BR"><span class="lang-switch__flag" aria-hidden="true">🇧🇷</span><span>Português (Brasil)</span></a></li><li><a href="/pl/services/development/" lang="pl"><span class="lang-switch__flag" aria-hidden="true">🇵🇱</span><span>Polski</span></a></li><li><a href="/tr/services/development/" lang="tr"><span class="lang-switch__flag" aria-hidden="true">🇹🇷</span><span>Türkçe</span></a></li><li><a href="/ja/services/development/" lang="ja"><span class="lang-switch__flag" aria-hidden="true">🇯🇵</span><span>日本語</span></a></li><li><a href="/ko/services/development/" lang="ko" aria-current="page"><span class="lang-switch__flag" aria-hidden="true">🇰🇷</span><span>한국어</span></a></li></ul></details></span>
+    </div>
+  </div>
+
+  <main>
+    <section class="detail-hero">
+      <div class="detail-hero__wash" aria-hidden="true"></div>
+      <div class="ms-container">
+        <a class="ms-btn ms-btn--link detail__back" href="/ko/"><i data-lucide="arrow-left"></i> 홈</a>
+        <h1 class="detail__title dev-title">앱과 웹사이트.<br>아이디어부터 지원까지.</h1>
+        <p class="detail__tagline">처음부터 만들고, 공개하고, 이미 운영 중인 것도 맡습니다. 가격과 기간은 시작 전에 알려 드립니다.</p>
+        <div class="detail__cta"><a class="ms-btn ms-btn--primary" href="mailto:mordansoft@gmail.com?subject=%EC%83%88%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8">프로젝트 문의하기 <span class="ms-btn__icon"><i data-lucide="arrow-up-right"></i></span></a></div>
+        <nav class="ways" aria-label="서비스">
+          <a class="way" href="#apps"><span class="way__n">01</span><b>앱</b><span>iOS와 Android, 스토어 제출 준비 완료</span></a>
+          <a class="way" href="#sites"><span class="way__n">02</span><b>웹사이트</b><span>제작과 호스팅</span></a>
+          <a class="way" href="#support"><span class="way__n">03</span><b>지원</b><span>기존 앱과 웹사이트 대상</span></a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section" id="apps">
+      <div class="ms-container duo">
+        <div class="js-reveal">
+          <span class="ms-eyebrow">// 앱</span>
+          <h2 class="section__title duo__title">당신의 아이디어를<br>두 스토어에</h2>
+          <p class="duo__lead">Flutter 앱 하나로 iPhone과 Android를 모두 지원합니다. 제출 가능한 빌드와 소스 코드를 드립니다.</p>
+          <ul class="does"><li><i data-lucide="check"></i><span>온보딩, 결제 화면, 구독</span></li><li><i data-lucide="check"></i><span>이벤트 분석</span></li><li><i data-lucide="check"></i><span>스토어 페이지: 이름, 설명, 키워드</span></li></ul>
+          <dl class="facts"><div><dt>유틸리티 앱</dt><dd>$1,500부터</dd></div><div><dt>기간</dt><dd>영업일 7–10일</dd></div><div><dt>스토어 페이지</dt><dd>$700</dd></div></dl>
+        </div>
+        <div class="pair js-reveal" data-delay="1">
+          <div class="phone"><img src="/assets/img/aok/s4_guide.png" alt="자체 앱 Angle of Knife 화면"></div>
+          <div class="phone"><img src="/assets/img/toneladder/read_ko.jpg" alt="자체 앱 Toneladder 화면: 악보 읽기"></div>
+          <p class="cap">자체 앱: <a href="/ko/aok/">Angle of Knife</a>, <a href="/ko/toneladder/">Toneladder</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="sites" data-theme="dark">
+      <div class="ms-container duo duo--flip">
+        <div class="js-reveal">
+          <span class="ms-eyebrow">// 웹사이트</span>
+          <h2 class="section__title duo__title">바로 열리는 웹사이트</h2>
+          <p class="duo__lead">시안이 아니라 고객님의 도메인에서 작동하는 사이트입니다. 페이지를 만들고, 공개하고, 휴대폰과 컴퓨터에서 확인합니다.</p>
+          <ul class="does"><li><i data-lucide="check"></i><span>회사 사이트, 제품 페이지, 온라인 계산기</span></li><li><i data-lucide="check"></i><span>여러 언어 지원</span></li><li><i data-lucide="check"></i><span>호스팅: 도메인, 보안 연결, 게시</span></li><li><i data-lucide="check"></i><span>앱용: 지원 페이지와 정책 페이지</span></li></ul>
+          <dl class="facts"><div><dt>가격과 기간</dt><dd>작업 내용을 상의한 뒤 알려 드립니다</dd></div></dl>
+        </div>
+        <div class="js-reveal" data-delay="1">
+          <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>meat.mordansoft.com</span></div><img src="/assets/img/services/meat_en.jpg" width="1280" height="800" alt="고기 염지 계산기 자체 사이트"></div>
+          <p class="cap">19개 언어로 제공하는 자체 계산기 사이트. <a href="https://meat.mordansoft.com/">열기</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="ms-container">
+        <div class="section__head js-reveal">
+          <span class="ms-eyebrow">// 지원</span>
+          <h2 class="section__title">이미 프로젝트가 있나요? 이어서 맡겠습니다</h2>
+          <p class="duo__lead">누가 만들었든 괜찮습니다. 먼저 상태를 살펴본 뒤 가격을 알려 드립니다.</p>
+        </div>
+        <div class="packages">
+          <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">앱 인수</h3><p class="pkg__text">개발자 계정 이전, 라이브러리 업데이트, 새 결제 화면, 제출 전 빌드 점검.</p><span class="pkg__meta">$600부터 · 영업일 3–7일</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">수정과 개선</h3><p class="pkg__text">오류를 고치고, 기능과 언어를 추가하고, 앱과 사이트의 페이지를 업데이트합니다.</p><span class="pkg__meta">작업별 견적</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="2"><h3 class="pkg__name">수치 분석</h3><p class="pkg__text">스토어, 구독, 분석 데이터를 보고서 하나로 정리해 앱이 사용자와 매출을 어디서 잃는지 보여 드립니다. <a href="/ko/services/app-data-review/">자세히 보기</a></p><span class="pkg__meta">App data review</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <div class="ms-container">
+        <div class="section__head js-reveal">
+          <span class="ms-eyebrow">// 작업 사례</span>
+          <h2 class="section__title">스토어에 출시한 자체 앱</h2>
+          <p class="duo__lead">직접 기획하고, 만들고, 출시하고, 관리합니다. 가장 인기 있는 Angle of Knife는 설치 수가 5만을 넘었습니다.</p>
+        </div>
+        <ul class="works js-reveal"><li><a class="work" href="/ko/aok/"><img src="/assets/img/aok/icon.png" alt="" width="56" height="56"><span><b>Angle of Knife</b><span>칼 갈기</span></span></a></li><li><a class="work" href="/ko/saltcure/"><img src="/assets/saltcure/icon.png" alt="" width="56" height="56"><span><b>SaltCure</b><span>집에서 하는 고기 염지</span></span></a></li><li><a class="work" href="/ko/sloviko/"><img src="/assets/sloviko-icon.png" alt="" width="56" height="56"><span><b>Sloviko</b><span>영어 단어</span></span></a></li><li><a class="work" href="/ko/rowline/"><img src="/assets/img/rowline/icon.png" alt="" width="56" height="56"><span><b>Rowline</b><span>뜨개질 단수 카운터</span></span></a></li><li><a class="work" href="/ko/bodyladder/"><img src="/assets/img/bodyladder/icon.png" alt="" width="56" height="56"><span><b>Bodyladder</b><span>맨몸 운동</span></span></a></li><li><a class="work" href="/ko/beanjar/"><img src="/assets/beanjar/icon.svg" alt="" width="56" height="56"><span><b>Beanjar</b><span>아이 집안일</span></span></a></li><li><a class="work" href="/ko/toneladder/"><img src="/assets/img/toneladder/icon.png" alt="" width="56" height="56"><span><b>Toneladder</b><span>악보와 청음</span></span></a></li><li><a class="work" href="/pencilcast/"><img src="/assets/img/pencilcast/icon.png" alt="" width="56" height="56"><span><b>Pencilcast</b><span>사진을 종이에 따라 그리기</span></span></a></li><li><a class="work" href="/foxandace/"><img src="/assets/img/foxandace/icon.png" alt="" width="56" height="56"><span><b>Foxandace</b><span>카드 게임</span></span></a></li></ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="ms-container">
+        <div class="section__head js-reveal">
+          <span class="ms-eyebrow">// 진행 방식</span>
+          <h2 class="section__title">가격과 기간에 예상 밖의 일은 없습니다</h2>
+        </div>
+        <ol class="steps js-reveal">
+          <li>필요한 것을 알려 주시고 마음에 드는 예시를 보내 주세요.</li>
+          <li>범위, 가격, 마감일을 답변드립니다.</li>
+          <li>선금 50%를 받고 시작합니다.</li>
+          <li>기간 중간에 작동하는 버전을 보여 드립니다. 수정은 마지막이 아니라 진행 중에 반영합니다.</li>
+          <li>결과물과 소스 코드를 넘겨 드리고 잔금 50%를 받습니다.</li>
+          <li>납품 후 2주간 발견된 오류를 무상으로 수정합니다.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section detail-close dark" data-theme="dark">
+      <div class="ms-container ms-container--narrow js-reveal">
+        <h2 class="detail-close__title">만들고 싶은 것을 알려 주세요</h2>
+        <p class="detail-close__text">몇 문장이면 충분합니다. 영업일 기준 2일 이내에 회신드립니다.</p>
+        <a class="ms-btn ms-btn--primary" href="mailto:mordansoft@gmail.com?subject=%EC%83%88%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8">메일 보내기 <span class="ms-btn__icon"><i data-lucide="arrow-up-right"></i></span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="ms-container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 79 67.5" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M0 67.5V33.5A21.5 21.5 0 0 1 21.5 12H25.5A21.5 21.5 0 0 1 47 33.5V67.5H32V33.5A6.5 6.5 0 0 0 25.5 27H21.5A6.5 6.5 0 0 0 15 33.5V67.5Z"></path><path fill="#E2622B" d="M35.914 9.132A21.5 21.5 0 0 1 53.5 0H57.5A21.5 21.5 0 0 1 79 21.5V67.5H64V21.5A6.5 6.5 0 0 0 57.5 15H53.5A6.5 6.5 0 0 0 47.572 18.834A26.5 26.5 0 0 0 35.914 9.132Z"></path></svg>
+        </span>
+        <div>
+          <div class="footer-brand__name">Mordan<b>Soft</b></div><div class="footer-brand__slogan">Get good at it.</div>
+          <div class="footer-copy">© 2026 MordanSoft</div>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <h4>제품</h4>
+        <a href="/ko/saltcure/">SaltCure</a>
+        <a href="/ko/aok/">AoK — Angle of Knife</a>
+        <a href="/ko/sloviko/">Sloviko</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    if (window.lucide) lucide.createIcons();
+    (function () {
+      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var els = document.querySelectorAll('.js-reveal');
+      if (reduced || !('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('is-in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
+      }, { threshold: 0.08, rootMargin: '0px 0px -5% 0px' });
+      els.forEach(function (el) { io.observe(el); });
+    }());
+  </script>
+
+<!-- web analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5a3f2bc95732486688415649c2f82eee"}'></script>
+<!-- /web analytics -->
+</body>
+</html>
