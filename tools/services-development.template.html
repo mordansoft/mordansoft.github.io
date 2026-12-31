@@ -241,6 +241,7 @@
     .does li { display: flex; gap: var(--space-3); align-items: flex-start; line-height: var(--leading-normal); }
     .does svg { width: 20px; height: 20px; flex: none; margin-top: 2px; color: var(--accent-text); }
     .facts { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-10); margin: var(--space-8) 0 0; padding-top: var(--space-6); border-top: 1px solid var(--border); }
+    .facts--two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 420px; }
     .facts dt { font-size: var(--text-sm); color: var(--text-muted); }
     .facts dd { margin: var(--space-1) 0 0; font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); max-width: 500px; margin-inline: auto; align-items: start; }
@@ -261,6 +262,8 @@
     .work b { display: block; font-size: var(--text-base); font-weight: 600; color: var(--text-primary); }
     @media (min-width: 560px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 960px) { .works { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (min-width: 720px) { #support .packages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    #support .pkg__meta { font-size: var(--text-sm); color: var(--text-primary); }
     [id] { scroll-margin-top: 60px; }
     @media (min-width: 720px) { .ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     @media (min-width: 900px) { .duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-16); } .duo--flip > :first-child { order: 2; } }
@@ -304,7 +307,7 @@
           <h2 class="section__title duo__title">{{aH}}</h2>
           <p class="duo__lead">{{aLead}}</p>
           <ul class="does"><li><i data-lucide="check"></i><span>{{a1}}</span></li><li><i data-lucide="check"></i><span>{{a2}}</span></li><li><i data-lucide="check"></i><span>{{a3}}</span></li></ul>
-          <dl class="facts"><div><dt>{{f1}}</dt><dd>{{f1v}}</dd></div><div><dt>{{f2}}</dt><dd>{{f2v}}</dd></div><div><dt>{{f3}}</dt><dd>{{f3v}}</dd></div></dl>
+          <dl class="facts facts--two"><div><dt>{{f1}}</dt><dd>{{f1v}}</dd></div><div><dt>{{f2}}</dt><dd>{{f2v}}</dd></div><div><dt>{{g}}</dt><dd>{{gv}}</dd></div><div><dt>{{f3}}</dt><dd>{{f3v}}</dd></div></dl>
         </div>
         <div class="pair js-reveal" data-delay="1">
           <div class="phone"><img src="{{imgAok}}" alt="{{altAok}}"></div>
@@ -321,7 +324,7 @@
           <h2 class="section__title duo__title">{{sH}}</h2>
           <p class="duo__lead">{{sLead}}</p>
           <ul class="does"><li><i data-lucide="check"></i><span>{{s1}}</span></li><li><i data-lucide="check"></i><span>{{s2}}</span></li><li><i data-lucide="check"></i><span>{{s3}}</span></li><li><i data-lucide="check"></i><span>{{s4}}</span></li></ul>
-          <dl class="facts"><div><dt>{{sP}}</dt><dd>{{sPv}}</dd></div></dl>
+          <dl class="facts"><div><dt>{{sP}}</dt><dd>{{sPv}}</dd></div><div><dt>{{g}}</dt><dd>{{gv}}</dd></div><div><dt>{{sT}}</dt><dd>{{sTv}}</dd></div></dl>
         </div>
         <div class="js-reveal" data-delay="1">
           <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>meat.mordansoft.com</span></div><img src="{{imgMeat}}" width="1280" height="800" alt="{{altMeat}}"></div>
@@ -339,8 +342,9 @@
         </div>
         <div class="packages">
           <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">{{p1}}</h3><p class="pkg__text">{{p1d}}</p><span class="pkg__meta">{{p1m}}</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">{{p2}}</h3><p class="pkg__text">{{p2d}}</p><span class="pkg__meta">{{p2m}}</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="2"><h3 class="pkg__name">{{p3}}</h3><p class="pkg__text">{{p3d}} <a href="{{adr}}">{{more}}</a></p><span class="pkg__meta">App data review</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">{{m}}</h3><p class="pkg__text">{{md}}</p><span class="pkg__meta">{{mm}}</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">{{p2}}</h3><p class="pkg__text">{{p2d}}</p><span class="pkg__meta">{{p2m}}</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">{{p3}}</h3><p class="pkg__text">{{p3d}} <a href="{{adr}}">{{more}}</a></p><span class="pkg__meta">App data review</span></div>
         </div>
       </div>
     </section>

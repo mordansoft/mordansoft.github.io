@@ -253,6 +253,7 @@
     .does li { display: flex; gap: var(--space-3); align-items: flex-start; line-height: var(--leading-normal); }
     .does svg { width: 20px; height: 20px; flex: none; margin-top: 2px; color: var(--accent-text); }
     .facts { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-10); margin: var(--space-8) 0 0; padding-top: var(--space-6); border-top: 1px solid var(--border); }
+    .facts--two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 420px; }
     .facts dt { font-size: var(--text-sm); color: var(--text-muted); }
     .facts dd { margin: var(--space-1) 0 0; font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); max-width: 500px; margin-inline: auto; align-items: start; }
@@ -273,6 +274,8 @@
     .work b { display: block; font-size: var(--text-base); font-weight: 600; color: var(--text-primary); }
     @media (min-width: 560px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 960px) { .works { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (min-width: 720px) { #support .packages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    #support .pkg__meta { font-size: var(--text-sm); color: var(--text-primary); }
     [id] { scroll-margin-top: 60px; }
     @media (min-width: 720px) { .ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     @media (min-width: 900px) { .duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-16); } .duo--flip > :first-child { order: 2; } }
@@ -316,7 +319,7 @@
           <h2 class="section__title duo__title">Ваша ідея —<br>в обох магазинах</h2>
           <p class="duo__lead">Один застосунок на Flutter одразу для iPhone та Android. Віддаємо збірки, готові до подання, і вихідний код.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>Онбординг, екран оплати та підписки</span></li><li><i data-lucide="check"></i><span>Аналітика подій</span></li><li><i data-lucide="check"></i><span>Сторінка в магазині: назва, опис, ключові слова</span></li></ul>
-          <dl class="facts"><div><dt>Застосунок-утиліта</dt><dd>від $1 500</dd></div><div><dt>Строк</dt><dd>7–10 робочих днів</dd></div><div><dt>Сторінка в магазині</dt><dd>$700</dd></div></dl>
+          <dl class="facts facts--two"><div><dt>Застосунок-утиліта</dt><dd>від $1 500</dd></div><div><dt>Строк</dt><dd>7–10 робочих днів</dd></div><div><dt>Гарантія</dt><dd>3 місяці</dd></div><div><dt>Сторінка в магазині</dt><dd>$700</dd></div></dl>
         </div>
         <div class="pair js-reveal" data-delay="1">
           <div class="phone"><img src="/assets/img/aok/s4_guide_uk.png" alt="Екран нашого застосунку Angle of Knife"></div>
@@ -333,7 +336,7 @@
           <h2 class="section__title duo__title">Сайт, який уже відкривається</h2>
           <p class="duo__lead">Не макет, а робочий сайт на вашому домені: робимо сторінки, розміщуємо й перевіряємо на телефоні та комп’ютері.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>Сайт компанії, сторінка продукту, онлайн-калькулятор</span></li><li><i data-lucide="check"></i><span>Кілька мов</span></li><li><i data-lucide="check"></i><span>Розміщення: домен, захищене з’єднання, публікація</span></li><li><i data-lucide="check"></i><span>Для застосунку: сторінки підтримки та політики</span></li></ul>
-          <dl class="facts"><div><dt>Ціна та строк</dt><dd>називаємо після розмови про задачу</dd></div></dl>
+          <dl class="facts"><div><dt>Ціна</dt><dd>від $300</dd></div><div><dt>Гарантія</dt><dd>3 місяці</dd></div><div><dt>Строк</dt><dd>називаємо після розмови про задачу</dd></div></dl>
         </div>
         <div class="js-reveal" data-delay="1">
           <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>meat.mordansoft.com</span></div><img src="/assets/img/services/meat_uk.jpg" width="1280" height="800" alt="Наш сайт із калькуляторами соління м’яса"></div>
@@ -351,8 +354,9 @@
         </div>
         <div class="packages">
           <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">Приймання застосунку</h3><p class="pkg__text">Перенесення на ваш акаунт розробника, оновлення бібліотек, новий екран оплати, перевірка збірки перед поданням.</p><span class="pkg__meta">від $600 · 3–7 робочих днів</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Виправлення та доробки</h3><p class="pkg__text">Виправляємо помилки, додаємо функції та мови, оновлюємо сторінки в застосунку й на сайті.</p><span class="pkg__meta">ціна за задачею</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="2"><h3 class="pkg__name">Розбір цифр</h3><p class="pkg__text">Зводимо дані магазинів, підписок і аналітики в один звіт: де застосунок втрачає людей і гроші. <a href="/uk/services/app-data-review/">Докладніше</a></p><span class="pkg__meta">App data review</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Щомісячна підтримка</h3><p class="pkg__text">Оновлення під нові версії iOS та Android, виправлення помилок і дрібні правки. Кількість годин погоджуємо під ваш проєкт.</p><span class="pkg__meta">від $300 на місяць</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">Виправлення та доробки</h3><p class="pkg__text">Виправляємо помилки, додаємо функції та мови, оновлюємо сторінки в застосунку й на сайті.</p><span class="pkg__meta">ціна за задачею</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Розбір цифр</h3><p class="pkg__text">Зводимо дані магазинів, підписок і аналітики в один звіт: де застосунок втрачає людей і гроші. <a href="/uk/services/app-data-review/">Докладніше</a></p><span class="pkg__meta">App data review</span></div>
         </div>
       </div>
     </section>
@@ -380,7 +384,7 @@
           <li>50% передоплата — і починаємо.</li>
           <li>На середині строку показуємо робочу версію, щоб правки були по ходу, а не в кінці.</li>
           <li>Здаємо роботу й вихідний код, ви вносите другу половину.</li>
-          <li>Два тижні після здачі безкоштовно виправляємо знайдені помилки.</li>
+          <li>Три місяці гарантії: свої помилки виправляємо безкоштовно.</li>
         </ol>
       </div>
     </section>

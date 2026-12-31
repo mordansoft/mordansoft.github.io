@@ -253,6 +253,7 @@
     .does li { display: flex; gap: var(--space-3); align-items: flex-start; line-height: var(--leading-normal); }
     .does svg { width: 20px; height: 20px; flex: none; margin-top: 2px; color: var(--accent-text); }
     .facts { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-10); margin: var(--space-8) 0 0; padding-top: var(--space-6); border-top: 1px solid var(--border); }
+    .facts--two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 420px; }
     .facts dt { font-size: var(--text-sm); color: var(--text-muted); }
     .facts dd { margin: var(--space-1) 0 0; font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); max-width: 500px; margin-inline: auto; align-items: start; }
@@ -273,6 +274,8 @@
     .work b { display: block; font-size: var(--text-base); font-weight: 600; color: var(--text-primary); }
     @media (min-width: 560px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 960px) { .works { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (min-width: 720px) { #support .packages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    #support .pkg__meta { font-size: var(--text-sm); color: var(--text-primary); }
     [id] { scroll-margin-top: 60px; }
     @media (min-width: 720px) { .ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     @media (min-width: 900px) { .duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-16); } .duo--flip > :first-child { order: 2; } }
@@ -316,7 +319,7 @@
           <h2 class="section__title duo__title">あなたのアイデアを、<br>両方のストアへ</h2>
           <p class="duo__lead">Flutterのアプリ1本でiPhoneとAndroidの両方に対応。申請できるビルドとソースコードをお渡しします。</p>
           <ul class="does"><li><i data-lucide="check"></i><span>オンボーディング、課金画面、サブスクリプション</span></li><li><i data-lucide="check"></i><span>イベント分析</span></li><li><i data-lucide="check"></i><span>ストアページ：名前、説明文、キーワード</span></li></ul>
-          <dl class="facts"><div><dt>ユーティリティアプリ</dt><dd>$1,500〜</dd></div><div><dt>期間</dt><dd>7〜10営業日</dd></div><div><dt>ストアページ</dt><dd>$700</dd></div></dl>
+          <dl class="facts facts--two"><div><dt>ユーティリティアプリ</dt><dd>$1,500〜</dd></div><div><dt>期間</dt><dd>7〜10営業日</dd></div><div><dt>保証</dt><dd>3か月</dd></div><div><dt>ストアページ</dt><dd>$700</dd></div></dl>
         </div>
         <div class="pair js-reveal" data-delay="1">
           <div class="phone"><img src="/assets/img/aok/s4_guide.png" alt="自社アプリ Angle of Knife の画面"></div>
@@ -333,7 +336,7 @@
           <h2 class="section__title duo__title">すぐに開けるサイトを</h2>
           <p class="duo__lead">見本ではなく、ご自身のドメインで動くサイトです。ページを作り、公開し、スマートフォンとパソコンで確認します。</p>
           <ul class="does"><li><i data-lucide="check"></i><span>会社サイト、製品ページ、オンライン計算ツール</span></li><li><i data-lucide="check"></i><span>多言語対応</span></li><li><i data-lucide="check"></i><span>公開：ドメイン、安全な接続、公開作業</span></li><li><i data-lucide="check"></i><span>アプリ向け：サポートページとポリシーページ</span></li></ul>
-          <dl class="facts"><div><dt>価格と期間</dt><dd>内容を伺ったうえでお伝えします</dd></div></dl>
+          <dl class="facts"><div><dt>価格</dt><dd>$300〜</dd></div><div><dt>保証</dt><dd>3か月</dd></div><div><dt>期間</dt><dd>内容を伺ったうえでお伝えします</dd></div></dl>
         </div>
         <div class="js-reveal" data-delay="1">
           <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>meat.mordansoft.com</span></div><img src="/assets/img/services/meat_en.jpg" width="1280" height="800" alt="肉の塩漬け計算ツールの自社サイト"></div>
@@ -351,8 +354,9 @@
         </div>
         <div class="packages">
           <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">アプリの引き継ぎ</h3><p class="pkg__text">あなたのデベロッパーアカウントへの移管、ライブラリの更新、新しい課金画面、申請前のビルド確認。</p><span class="pkg__meta">$600〜 · 3〜7営業日</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">修正と改良</h3><p class="pkg__text">不具合の修正、機能や言語の追加、アプリとサイトのページ更新を行います。</p><span class="pkg__meta">内容に応じてお見積もり</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="2"><h3 class="pkg__name">数字の分析</h3><p class="pkg__text">ストア、サブスクリプション、分析のデータを1つのレポートに。ユーザーと売上がどこで失われているかを示します。 <a href="/ja/services/app-data-review/">詳しく見る</a></p><span class="pkg__meta">App data review</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">月額サポート</h3><p class="pkg__text">iOS・Androidの新バージョンへの対応、不具合の修正、小さな変更。作業時間はプロジェクトに合わせて決めます。</p><span class="pkg__meta">月額$300〜</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">修正と改良</h3><p class="pkg__text">不具合の修正、機能や言語の追加、アプリとサイトのページ更新を行います。</p><span class="pkg__meta">内容に応じてお見積もり</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">数字の分析</h3><p class="pkg__text">ストア、サブスクリプション、分析のデータを1つのレポートに。ユーザーと売上がどこで失われているかを示します。 <a href="/ja/services/app-data-review/">詳しく見る</a></p><span class="pkg__meta">App data review</span></div>
         </div>
       </div>
     </section>
@@ -380,7 +384,7 @@
           <li>前金50%で着手します。</li>
           <li>期間の中間で動くバージョンをお見せします。修正は最後ではなく途中で反映します。</li>
           <li>成果物とソースコードを納品し、残り半額をお支払いいただきます。</li>
-          <li>納品後2週間は、見つかった不具合を無償で修正します。</li>
+          <li>納品後3か月の保証：当社起因の不具合を無償で修正します。</li>
         </ol>
       </div>
     </section>

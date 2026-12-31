@@ -253,6 +253,7 @@
     .does li { display: flex; gap: var(--space-3); align-items: flex-start; line-height: var(--leading-normal); }
     .does svg { width: 20px; height: 20px; flex: none; margin-top: 2px; color: var(--accent-text); }
     .facts { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-10); margin: var(--space-8) 0 0; padding-top: var(--space-6); border-top: 1px solid var(--border); }
+    .facts--two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 420px; }
     .facts dt { font-size: var(--text-sm); color: var(--text-muted); }
     .facts dd { margin: var(--space-1) 0 0; font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); max-width: 500px; margin-inline: auto; align-items: start; }
@@ -273,6 +274,8 @@
     .work b { display: block; font-size: var(--text-base); font-weight: 600; color: var(--text-primary); }
     @media (min-width: 560px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 960px) { .works { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (min-width: 720px) { #support .packages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    #support .pkg__meta { font-size: var(--text-sm); color: var(--text-primary); }
     [id] { scroll-margin-top: 60px; }
     @media (min-width: 720px) { .ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     @media (min-width: 900px) { .duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-16); } .duo--flip > :first-child { order: 2; } }
@@ -316,7 +319,7 @@
           <h2 class="section__title duo__title">Your idea,<br>in both stores</h2>
           <p class="duo__lead">One Flutter app for iPhone and Android at once. You get builds ready to submit and the source code.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>Onboarding, paywall and subscriptions</span></li><li><i data-lucide="check"></i><span>Event analytics</span></li><li><i data-lucide="check"></i><span>Store listing: title, description, keywords</span></li></ul>
-          <dl class="facts"><div><dt>Utility app</dt><dd>from $1,500</dd></div><div><dt>Time</dt><dd>7–10 working days</dd></div><div><dt>Store listing</dt><dd>$700</dd></div></dl>
+          <dl class="facts facts--two"><div><dt>Utility app</dt><dd>from $1,500</dd></div><div><dt>Time</dt><dd>7–10 working days</dd></div><div><dt>Warranty</dt><dd>3 months</dd></div><div><dt>Store listing</dt><dd>$700</dd></div></dl>
         </div>
         <div class="pair js-reveal" data-delay="1">
           <div class="phone"><img src="/assets/img/aok/s4_guide.png" alt="A screen from our app Angle of Knife"></div>
@@ -333,7 +336,7 @@
           <h2 class="section__title duo__title">A website that already opens</h2>
           <p class="duo__lead">Not a mockup but a working site on your own domain: we make the pages, put them online and check them on phone and desktop.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>Company site, product page, online calculator</span></li><li><i data-lucide="check"></i><span>Several languages</span></li><li><i data-lucide="check"></i><span>Hosting: domain, secure connection, publishing</span></li><li><i data-lucide="check"></i><span>For an app: support and policy pages</span></li></ul>
-          <dl class="facts"><div><dt>Price and time</dt><dd>named once we have talked it through</dd></div></dl>
+          <dl class="facts"><div><dt>Price</dt><dd>from $300</dd></div><div><dt>Warranty</dt><dd>3 months</dd></div><div><dt>Time</dt><dd>named once we have talked it through</dd></div></dl>
         </div>
         <div class="js-reveal" data-delay="1">
           <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>meat.mordansoft.com</span></div><img src="/assets/img/services/meat_en.jpg" width="1280" height="800" alt="Our website with meat curing calculators"></div>
@@ -351,8 +354,9 @@
         </div>
         <div class="packages">
           <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">Taking over an app</h3><p class="pkg__text">Moved to your developer account, libraries updated, a new paywall, and the build checked before you submit it.</p><span class="pkg__meta">from $600 · 3–7 working days</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Fixes and improvements</h3><p class="pkg__text">We fix bugs, add features and languages, and update pages in the app and on the site.</p><span class="pkg__meta">priced per task</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="2"><h3 class="pkg__name">Reading the numbers</h3><p class="pkg__text">Store, subscription and analytics data in one report: where the app loses people and money. <a href="/services/app-data-review/">Learn more</a></p><span class="pkg__meta">App data review</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Monthly support</h3><p class="pkg__text">Updates for new iOS and Android versions, bug fixes and small edits. We agree on the hours for your project.</p><span class="pkg__meta">from $300 per month</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">Fixes and improvements</h3><p class="pkg__text">We fix bugs, add features and languages, and update pages in the app and on the site.</p><span class="pkg__meta">priced per task</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Reading the numbers</h3><p class="pkg__text">Store, subscription and analytics data in one report: where the app loses people and money. <a href="/services/app-data-review/">Learn more</a></p><span class="pkg__meta">App data review</span></div>
         </div>
       </div>
     </section>
@@ -380,7 +384,7 @@
           <li>50% up front, and we start.</li>
           <li>Halfway through we show you a working version, so changes go in along the way, not at the end.</li>
           <li>We hand over the work and the source code; you pay the second half.</li>
-          <li>Two weeks of free fixes for anything found after delivery.</li>
+          <li>Three months of warranty: we fix our bugs for free.</li>
         </ol>
       </div>
     </section>

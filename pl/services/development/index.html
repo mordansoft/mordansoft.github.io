@@ -253,6 +253,7 @@
     .does li { display: flex; gap: var(--space-3); align-items: flex-start; line-height: var(--leading-normal); }
     .does svg { width: 20px; height: 20px; flex: none; margin-top: 2px; color: var(--accent-text); }
     .facts { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-10); margin: var(--space-8) 0 0; padding-top: var(--space-6); border-top: 1px solid var(--border); }
+    .facts--two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 420px; }
     .facts dt { font-size: var(--text-sm); color: var(--text-muted); }
     .facts dd { margin: var(--space-1) 0 0; font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); max-width: 500px; margin-inline: auto; align-items: start; }
@@ -273,6 +274,8 @@
     .work b { display: block; font-size: var(--text-base); font-weight: 600; color: var(--text-primary); }
     @media (min-width: 560px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 960px) { .works { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (min-width: 720px) { #support .packages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    #support .pkg__meta { font-size: var(--text-sm); color: var(--text-primary); }
     [id] { scroll-margin-top: 60px; }
     @media (min-width: 720px) { .ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     @media (min-width: 900px) { .duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-16); } .duo--flip > :first-child { order: 2; } }
@@ -316,7 +319,7 @@
           <h2 class="section__title duo__title">Twój pomysł<br>w obu sklepach</h2>
           <p class="duo__lead">Jedna aplikacja we Flutterze od razu na iPhone’a i Androida. Dostajesz buildy gotowe do wysłania i kod źródłowy.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>Onboarding, ekran płatności i subskrypcje</span></li><li><i data-lucide="check"></i><span>Analityka zdarzeń</span></li><li><i data-lucide="check"></i><span>Strona w sklepie: nazwa, opis, słowa kluczowe</span></li></ul>
-          <dl class="facts"><div><dt>Aplikacja-narzędzie</dt><dd>od $1 500</dd></div><div><dt>Termin</dt><dd>7–10 dni roboczych</dd></div><div><dt>Strona w sklepie</dt><dd>$700</dd></div></dl>
+          <dl class="facts facts--two"><div><dt>Aplikacja-narzędzie</dt><dd>od $1 500</dd></div><div><dt>Termin</dt><dd>7–10 dni roboczych</dd></div><div><dt>Gwarancja</dt><dd>3 miesiące</dd></div><div><dt>Strona w sklepie</dt><dd>$700</dd></div></dl>
         </div>
         <div class="pair js-reveal" data-delay="1">
           <div class="phone"><img src="/assets/img/aok/s4_guide_pl.png" alt="Ekran naszej aplikacji Angle of Knife"></div>
@@ -333,7 +336,7 @@
           <h2 class="section__title duo__title">Strona, która już działa</h2>
           <p class="duo__lead">Nie makieta, lecz działająca strona w Twojej domenie: robimy podstrony, publikujemy je i sprawdzamy na telefonie i komputerze.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>Strona firmy, strona produktu, kalkulator online</span></li><li><i data-lucide="check"></i><span>Kilka języków</span></li><li><i data-lucide="check"></i><span>Hosting: domena, bezpieczne połączenie, publikacja</span></li><li><i data-lucide="check"></i><span>Do aplikacji: strony pomocy i polityki</span></li></ul>
-          <dl class="facts"><div><dt>Cena i termin</dt><dd>podajemy po rozmowie o zadaniu</dd></div></dl>
+          <dl class="facts"><div><dt>Cena</dt><dd>od $300</dd></div><div><dt>Gwarancja</dt><dd>3 miesiące</dd></div><div><dt>Termin</dt><dd>podajemy po rozmowie o zadaniu</dd></div></dl>
         </div>
         <div class="js-reveal" data-delay="1">
           <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>meat.mordansoft.com</span></div><img src="/assets/img/services/meat_pl.jpg" width="1280" height="800" alt="Nasza strona z kalkulatorami peklowania mięsa"></div>
@@ -351,8 +354,9 @@
         </div>
         <div class="packages">
           <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">Przejęcie aplikacji</h3><p class="pkg__text">Przeniesienie na Twoje konto dewelopera, aktualizacja bibliotek, nowy ekran płatności i sprawdzenie buildu przed wysyłką.</p><span class="pkg__meta">od $600 · 3–7 dni roboczych</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Poprawki i rozbudowa</h3><p class="pkg__text">Naprawiamy błędy, dodajemy funkcje i języki, aktualizujemy strony w aplikacji i w serwisie.</p><span class="pkg__meta">cena zależna od zadania</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="2"><h3 class="pkg__name">Analiza liczb</h3><p class="pkg__text">Dane ze sklepów, subskrypcji i analityki w jednym raporcie: gdzie aplikacja traci ludzi i pieniądze. <a href="/pl/services/app-data-review/">Więcej</a></p><span class="pkg__meta">App data review</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Miesięczna opieka</h3><p class="pkg__text">Aktualizacje pod nowe wersje iOS i Androida, naprawa błędów i drobne zmiany. Liczbę godzin ustalamy pod Twój projekt.</p><span class="pkg__meta">od $300 miesięcznie</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">Poprawki i rozbudowa</h3><p class="pkg__text">Naprawiamy błędy, dodajemy funkcje i języki, aktualizujemy strony w aplikacji i w serwisie.</p><span class="pkg__meta">cena zależna od zadania</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Analiza liczb</h3><p class="pkg__text">Dane ze sklepów, subskrypcji i analityki w jednym raporcie: gdzie aplikacja traci ludzi i pieniądze. <a href="/pl/services/app-data-review/">Więcej</a></p><span class="pkg__meta">App data review</span></div>
         </div>
       </div>
     </section>
@@ -380,7 +384,7 @@
           <li>50% z góry i zaczynamy.</li>
           <li>W połowie terminu pokazujemy działającą wersję — poprawki na bieżąco, a nie na końcu.</li>
           <li>Oddajemy pracę i kod źródłowy, a Ty płacisz drugą połowę.</li>
-          <li>Dwa tygodnie po oddaniu bezpłatnie poprawiamy znalezione błędy.</li>
+          <li>Trzy miesiące gwarancji: swoje błędy poprawiamy bezpłatnie.</li>
         </ol>
       </div>
     </section>

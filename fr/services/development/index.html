@@ -253,6 +253,7 @@
     .does li { display: flex; gap: var(--space-3); align-items: flex-start; line-height: var(--leading-normal); }
     .does svg { width: 20px; height: 20px; flex: none; margin-top: 2px; color: var(--accent-text); }
     .facts { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-10); margin: var(--space-8) 0 0; padding-top: var(--space-6); border-top: 1px solid var(--border); }
+    .facts--two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 420px; }
     .facts dt { font-size: var(--text-sm); color: var(--text-muted); }
     .facts dd { margin: var(--space-1) 0 0; font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); max-width: 500px; margin-inline: auto; align-items: start; }
@@ -273,6 +274,8 @@
     .work b { display: block; font-size: var(--text-base); font-weight: 600; color: var(--text-primary); }
     @media (min-width: 560px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 960px) { .works { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (min-width: 720px) { #support .packages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    #support .pkg__meta { font-size: var(--text-sm); color: var(--text-primary); }
     [id] { scroll-margin-top: 60px; }
     @media (min-width: 720px) { .ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     @media (min-width: 900px) { .duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-16); } .duo--flip > :first-child { order: 2; } }
@@ -316,7 +319,7 @@
           <h2 class="section__title duo__title">Votre idée,<br>sur les deux stores</h2>
           <p class="duo__lead">Une seule application Flutter pour iPhone et Android. Vous recevez des builds prêtes à soumettre et le code source.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>Onboarding, écran de paiement et abonnements</span></li><li><i data-lucide="check"></i><span>Suivi des événements</span></li><li><i data-lucide="check"></i><span>Fiche sur le store : titre, description, mots-clés</span></li></ul>
-          <dl class="facts"><div><dt>Application utilitaire</dt><dd>à partir de 1 500 $</dd></div><div><dt>Délai</dt><dd>7–10 jours ouvrés</dd></div><div><dt>Fiche sur le store</dt><dd>700 $</dd></div></dl>
+          <dl class="facts facts--two"><div><dt>Application utilitaire</dt><dd>à partir de 1 500 $</dd></div><div><dt>Délai</dt><dd>7–10 jours ouvrés</dd></div><div><dt>Garantie</dt><dd>3 mois</dd></div><div><dt>Fiche sur le store</dt><dd>700 $</dd></div></dl>
         </div>
         <div class="pair js-reveal" data-delay="1">
           <div class="phone"><img src="/assets/img/aok/s4_guide_fr.png" alt="Écran de notre application Angle of Knife"></div>
@@ -333,7 +336,7 @@
           <h2 class="section__title duo__title">Un site déjà en ligne</h2>
           <p class="duo__lead">Pas une maquette, mais un site qui fonctionne sur votre domaine : nous créons les pages, les mettons en ligne et les vérifions sur téléphone et ordinateur.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>Site d’entreprise, page produit, calculateur en ligne</span></li><li><i data-lucide="check"></i><span>Plusieurs langues</span></li><li><i data-lucide="check"></i><span>Hébergement : domaine, connexion sécurisée, publication</span></li><li><i data-lucide="check"></i><span>Pour une application : pages d’assistance et de confidentialité</span></li></ul>
-          <dl class="facts"><div><dt>Prix et délai</dt><dd>annoncés après un échange sur le projet</dd></div></dl>
+          <dl class="facts"><div><dt>Prix</dt><dd>à partir de 300 $</dd></div><div><dt>Garantie</dt><dd>3 mois</dd></div><div><dt>Délai</dt><dd>annoncé après un échange sur le projet</dd></div></dl>
         </div>
         <div class="js-reveal" data-delay="1">
           <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>meat.mordansoft.com</span></div><img src="/assets/img/services/meat_fr.jpg" width="1280" height="800" alt="Notre site de calculateurs pour saler la viande"></div>
@@ -351,8 +354,9 @@
         </div>
         <div class="packages">
           <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">Reprise d’une application</h3><p class="pkg__text">Transfert sur votre compte développeur, bibliothèques mises à jour, nouvel écran de paiement et build vérifiée avant soumission.</p><span class="pkg__meta">à partir de 600 $ · 3–7 jours ouvrés</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Corrections et améliorations</h3><p class="pkg__text">Nous corrigeons les bugs, ajoutons des fonctions et des langues, et mettons à jour les pages de l’application et du site.</p><span class="pkg__meta">prix selon la tâche</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="2"><h3 class="pkg__name">Lecture des chiffres</h3><p class="pkg__text">Données des stores, des abonnements et de l’analytique dans un seul rapport : où l’application perd des utilisateurs et de l’argent. <a href="/fr/services/app-data-review/">En savoir plus</a></p><span class="pkg__meta">App data review</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Suivi mensuel</h3><p class="pkg__text">Mises à jour pour les nouvelles versions d’iOS et d’Android, corrections de bugs et petites retouches. Le nombre d’heures est convenu selon votre projet.</p><span class="pkg__meta">à partir de 300 $ par mois</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">Corrections et améliorations</h3><p class="pkg__text">Nous corrigeons les bugs, ajoutons des fonctions et des langues, et mettons à jour les pages de l’application et du site.</p><span class="pkg__meta">prix selon la tâche</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Lecture des chiffres</h3><p class="pkg__text">Données des stores, des abonnements et de l’analytique dans un seul rapport : où l’application perd des utilisateurs et de l’argent. <a href="/fr/services/app-data-review/">En savoir plus</a></p><span class="pkg__meta">App data review</span></div>
         </div>
       </div>
     </section>
@@ -380,7 +384,7 @@
           <li>50 % à la commande, et nous commençons.</li>
           <li>À mi-parcours, nous montrons une version qui fonctionne : les retouches se font en route, pas à la fin.</li>
           <li>Nous livrons le travail et le code source, vous réglez le solde.</li>
-          <li>Deux semaines de corrections gratuites pour tout ce qui apparaît après la livraison.</li>
+          <li>Trois mois de garantie : nous corrigeons nos erreurs gratuitement.</li>
         </ol>
       </div>
     </section>

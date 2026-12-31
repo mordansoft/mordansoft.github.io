@@ -253,6 +253,7 @@
     .does li { display: flex; gap: var(--space-3); align-items: flex-start; line-height: var(--leading-normal); }
     .does svg { width: 20px; height: 20px; flex: none; margin-top: 2px; color: var(--accent-text); }
     .facts { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-10); margin: var(--space-8) 0 0; padding-top: var(--space-6); border-top: 1px solid var(--border); }
+    .facts--two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 420px; }
     .facts dt { font-size: var(--text-sm); color: var(--text-muted); }
     .facts dd { margin: var(--space-1) 0 0; font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); max-width: 500px; margin-inline: auto; align-items: start; }
@@ -273,6 +274,8 @@
     .work b { display: block; font-size: var(--text-base); font-weight: 600; color: var(--text-primary); }
     @media (min-width: 560px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 960px) { .works { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (min-width: 720px) { #support .packages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    #support .pkg__meta { font-size: var(--text-sm); color: var(--text-primary); }
     [id] { scroll-margin-top: 60px; }
     @media (min-width: 720px) { .ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     @media (min-width: 900px) { .duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-16); } .duo--flip > :first-child { order: 2; } }
@@ -316,7 +319,7 @@
           <h2 class="section__title duo__title">Fikriniz<br>iki mağazada birden</h2>
           <p class="duo__lead">iPhone ve Android için tek bir Flutter uygulaması. Gönderime hazır derlemeleri ve kaynak kodu alırsınız.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>Karşılama adımları, ödeme ekranı ve abonelikler</span></li><li><i data-lucide="check"></i><span>Olay analitiği</span></li><li><i data-lucide="check"></i><span>Mağaza sayfası: ad, açıklama, anahtar kelimeler</span></li></ul>
-          <dl class="facts"><div><dt>Araç uygulaması</dt><dd>$1.500'den başlıyor</dd></div><div><dt>Süre</dt><dd>7–10 iş günü</dd></div><div><dt>Mağaza sayfası</dt><dd>$700</dd></div></dl>
+          <dl class="facts facts--two"><div><dt>Araç uygulaması</dt><dd>$1.500'den başlıyor</dd></div><div><dt>Süre</dt><dd>7–10 iş günü</dd></div><div><dt>Garanti</dt><dd>3 ay</dd></div><div><dt>Mağaza sayfası</dt><dd>$700</dd></div></dl>
         </div>
         <div class="pair js-reveal" data-delay="1">
           <div class="phone"><img src="/assets/img/aok/s4_guide.png" alt="Angle of Knife uygulamamızdan bir ekran"></div>
@@ -333,7 +336,7 @@
           <h2 class="section__title duo__title">Şimdiden açılan bir site</h2>
           <p class="duo__lead">Taslak değil, kendi alan adınızda çalışan bir site: sayfaları yapıyor, yayına alıyor, telefonda ve bilgisayarda kontrol ediyoruz.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>Şirket sitesi, ürün sayfası, çevrimiçi hesaplayıcı</span></li><li><i data-lucide="check"></i><span>Birden fazla dil</span></li><li><i data-lucide="check"></i><span>Barındırma: alan adı, güvenli bağlantı, yayınlama</span></li><li><i data-lucide="check"></i><span>Uygulama için: destek ve gizlilik sayfaları</span></li></ul>
-          <dl class="facts"><div><dt>Fiyat ve süre</dt><dd>işi konuştuktan sonra söylüyoruz</dd></div></dl>
+          <dl class="facts"><div><dt>Fiyat</dt><dd>$300'dan başlıyor</dd></div><div><dt>Garanti</dt><dd>3 ay</dd></div><div><dt>Süre</dt><dd>işi konuştuktan sonra söylüyoruz</dd></div></dl>
         </div>
         <div class="js-reveal" data-delay="1">
           <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>meat.mordansoft.com</span></div><img src="/assets/img/services/meat_tr.jpg" width="1280" height="800" alt="Et kürleme hesaplayıcıları sitemiz"></div>
@@ -351,8 +354,9 @@
         </div>
         <div class="packages">
           <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">Uygulamayı devralma</h3><p class="pkg__text">Geliştirici hesabınıza taşıma, kütüphane güncellemesi, yeni ödeme ekranı ve gönderimden önce derleme kontrolü.</p><span class="pkg__meta">$600'dan başlıyor · 3–7 iş günü</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Düzeltme ve geliştirme</h3><p class="pkg__text">Hataları düzeltiyor, işlev ve dil ekliyor, uygulamadaki ve sitedeki sayfaları güncelliyoruz.</p><span class="pkg__meta">fiyat işe göre</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="2"><h3 class="pkg__name">Rakamların analizi</h3><p class="pkg__text">Mağaza, abonelik ve analitik verileri tek raporda: uygulama nerede kullanıcı ve para kaybediyor. <a href="/tr/services/app-data-review/">Ayrıntılar</a></p><span class="pkg__meta">App data review</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Aylık destek</h3><p class="pkg__text">Yeni iOS ve Android sürümleri için güncellemeler, hata düzeltmeleri ve küçük değişiklikler. Saat sayısını projenize göre birlikte belirleriz.</p><span class="pkg__meta">ayda $300'dan başlıyor</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">Düzeltme ve geliştirme</h3><p class="pkg__text">Hataları düzeltiyor, işlev ve dil ekliyor, uygulamadaki ve sitedeki sayfaları güncelliyoruz.</p><span class="pkg__meta">fiyat işe göre</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">Rakamların analizi</h3><p class="pkg__text">Mağaza, abonelik ve analitik verileri tek raporda: uygulama nerede kullanıcı ve para kaybediyor. <a href="/tr/services/app-data-review/">Ayrıntılar</a></p><span class="pkg__meta">App data review</span></div>
         </div>
       </div>
     </section>
@@ -380,7 +384,7 @@
           <li>%50 peşin, işe başlarız.</li>
           <li>Sürenin ortasında çalışan bir sürüm gösteririz; değişiklikler sonda değil, yol boyunca girer.</li>
           <li>İşi ve kaynak kodu teslim ederiz, ikinci yarıyı ödersiniz.</li>
-          <li>Teslimden sonra bulunan hataları iki hafta boyunca ücretsiz düzeltiriz.</li>
+          <li>Üç ay garanti: kendi hatalarımızı ücretsiz düzeltiriz.</li>
         </ol>
       </div>
     </section>

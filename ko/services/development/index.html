@@ -253,6 +253,7 @@
     .does li { display: flex; gap: var(--space-3); align-items: flex-start; line-height: var(--leading-normal); }
     .does svg { width: 20px; height: 20px; flex: none; margin-top: 2px; color: var(--accent-text); }
     .facts { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-10); margin: var(--space-8) 0 0; padding-top: var(--space-6); border-top: 1px solid var(--border); }
+    .facts--two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 420px; }
     .facts dt { font-size: var(--text-sm); color: var(--text-muted); }
     .facts dd { margin: var(--space-1) 0 0; font-size: var(--text-h5); font-weight: 600; color: var(--text-primary); }
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); max-width: 500px; margin-inline: auto; align-items: start; }
@@ -273,6 +274,8 @@
     .work b { display: block; font-size: var(--text-base); font-weight: 600; color: var(--text-primary); }
     @media (min-width: 560px) { .works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 960px) { .works { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (min-width: 720px) { #support .packages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    #support .pkg__meta { font-size: var(--text-sm); color: var(--text-primary); }
     [id] { scroll-margin-top: 60px; }
     @media (min-width: 720px) { .ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     @media (min-width: 900px) { .duo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-16); } .duo--flip > :first-child { order: 2; } }
@@ -316,7 +319,7 @@
           <h2 class="section__title duo__title">당신의 아이디어를<br>두 스토어에</h2>
           <p class="duo__lead">Flutter 앱 하나로 iPhone과 Android를 모두 지원합니다. 제출 가능한 빌드와 소스 코드를 드립니다.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>온보딩, 결제 화면, 구독</span></li><li><i data-lucide="check"></i><span>이벤트 분석</span></li><li><i data-lucide="check"></i><span>스토어 페이지: 이름, 설명, 키워드</span></li></ul>
-          <dl class="facts"><div><dt>유틸리티 앱</dt><dd>$1,500부터</dd></div><div><dt>기간</dt><dd>영업일 7–10일</dd></div><div><dt>스토어 페이지</dt><dd>$700</dd></div></dl>
+          <dl class="facts facts--two"><div><dt>유틸리티 앱</dt><dd>$1,500부터</dd></div><div><dt>기간</dt><dd>영업일 7–10일</dd></div><div><dt>보증</dt><dd>3개월</dd></div><div><dt>스토어 페이지</dt><dd>$700</dd></div></dl>
         </div>
         <div class="pair js-reveal" data-delay="1">
           <div class="phone"><img src="/assets/img/aok/s4_guide.png" alt="자체 앱 Angle of Knife 화면"></div>
@@ -333,7 +336,7 @@
           <h2 class="section__title duo__title">바로 열리는 웹사이트</h2>
           <p class="duo__lead">시안이 아니라 고객님의 도메인에서 작동하는 사이트입니다. 페이지를 만들고, 공개하고, 휴대폰과 컴퓨터에서 확인합니다.</p>
           <ul class="does"><li><i data-lucide="check"></i><span>회사 사이트, 제품 페이지, 온라인 계산기</span></li><li><i data-lucide="check"></i><span>여러 언어 지원</span></li><li><i data-lucide="check"></i><span>호스팅: 도메인, 보안 연결, 게시</span></li><li><i data-lucide="check"></i><span>앱용: 지원 페이지와 정책 페이지</span></li></ul>
-          <dl class="facts"><div><dt>가격과 기간</dt><dd>작업 내용을 상의한 뒤 알려 드립니다</dd></div></dl>
+          <dl class="facts"><div><dt>가격</dt><dd>$300부터</dd></div><div><dt>보증</dt><dd>3개월</dd></div><div><dt>기간</dt><dd>작업 내용을 상의한 뒤 알려 드립니다</dd></div></dl>
         </div>
         <div class="js-reveal" data-delay="1">
           <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>meat.mordansoft.com</span></div><img src="/assets/img/services/meat_en.jpg" width="1280" height="800" alt="고기 염지 계산기 자체 사이트"></div>
@@ -351,8 +354,9 @@
         </div>
         <div class="packages">
           <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">앱 인수</h3><p class="pkg__text">개발자 계정 이전, 라이브러리 업데이트, 새 결제 화면, 제출 전 빌드 점검.</p><span class="pkg__meta">$600부터 · 영업일 3–7일</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">수정과 개선</h3><p class="pkg__text">오류를 고치고, 기능과 언어를 추가하고, 앱과 사이트의 페이지를 업데이트합니다.</p><span class="pkg__meta">작업별 견적</span></div>
-          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="2"><h3 class="pkg__name">수치 분석</h3><p class="pkg__text">스토어, 구독, 분석 데이터를 보고서 하나로 정리해 앱이 사용자와 매출을 어디서 잃는지 보여 드립니다. <a href="/ko/services/app-data-review/">자세히 보기</a></p><span class="pkg__meta">App data review</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">월간 지원</h3><p class="pkg__text">새 iOS·Android 버전 대응 업데이트, 오류 수정, 작은 변경. 작업 시간은 프로젝트에 맞춰 협의합니다.</p><span class="pkg__meta">월 $300부터</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal"><h3 class="pkg__name">수정과 개선</h3><p class="pkg__text">오류를 고치고, 기능과 언어를 추가하고, 앱과 사이트의 페이지를 업데이트합니다.</p><span class="pkg__meta">작업별 견적</span></div>
+          <div class="ms-card ms-card--pad pkg js-reveal" data-delay="1"><h3 class="pkg__name">수치 분석</h3><p class="pkg__text">스토어, 구독, 분석 데이터를 보고서 하나로 정리해 앱이 사용자와 매출을 어디서 잃는지 보여 드립니다. <a href="/ko/services/app-data-review/">자세히 보기</a></p><span class="pkg__meta">App data review</span></div>
         </div>
       </div>
     </section>
@@ -380,7 +384,7 @@
           <li>선금 50%를 받고 시작합니다.</li>
           <li>기간 중간에 작동하는 버전을 보여 드립니다. 수정은 마지막이 아니라 진행 중에 반영합니다.</li>
           <li>결과물과 소스 코드를 넘겨 드리고 잔금 50%를 받습니다.</li>
-          <li>납품 후 2주간 발견된 오류를 무상으로 수정합니다.</li>
+          <li>3개월 보증: 저희 오류는 무상으로 수정합니다.</li>
         </ol>
       </div>
     </section>
