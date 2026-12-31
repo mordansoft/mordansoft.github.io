@@ -21,7 +21,7 @@
     .topbar { position: sticky; top: 0; z-index: 50; background: color-mix(in oklch, var(--surface) 88%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border-faint); }
     .topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); height: 60px; }
     .brand { display: inline-flex; align-items: center; gap: var(--space-3); color: var(--text-primary); text-decoration: none; font-weight: 600; letter-spacing: -0.02em; }
-    .brand b { color: var(--accent-text); font-weight: 600; }
+    .brand b { font-weight: 400; }
     .brand svg { width: 28px; height: 28px; }
     .toggle { display: inline-flex; align-items: center; gap: var(--space-2); font-family: var(--font-mono); font-size: var(--text-xs); color: var(--text-secondary); cursor: pointer; user-select: none; }
     .toggle input { accent-color: var(--accent); }
@@ -136,7 +136,7 @@
   <div class="topbar">
     <div class="ms-container topbar__inner">
       <a class="brand" href="/">
-        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="6" y="10" width="26" height="26" rx="7" fill="currentColor" opacity="0.22"/><rect x="12" y="14" width="26" height="26" rx="7" fill="currentColor" opacity="0.45"/><rect x="18" y="18" width="24" height="24" rx="7" fill="#E0632C"/><rect x="24" y="24" width="12" height="12" rx="3.5" fill="#000" opacity="0.16"/></svg>
+        <svg viewBox="0 0 79 67.5" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="currentColor" d="M0 67.5V33.5A21.5 21.5 0 0 1 21.5 12H25.5A21.5 21.5 0 0 1 47 33.5V67.5H32V33.5A6.5 6.5 0 0 0 25.5 27H21.5A6.5 6.5 0 0 0 15 33.5V67.5Z"></path><path fill="#E2622B" d="M35.914 9.132A21.5 21.5 0 0 1 53.5 0H57.5A21.5 21.5 0 0 1 79 21.5V67.5H64V21.5A6.5 6.5 0 0 0 57.5 15H53.5A6.5 6.5 0 0 0 47.572 18.834A26.5 26.5 0 0 0 35.914 9.132Z"></path></svg>
         <span>Mordan<b>Soft</b> · gig rehearsal</span>
       </a>
       <label class="toggle"><input type="checkbox" id="toggle-n" checked> item numbers</label>
