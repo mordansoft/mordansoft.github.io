@@ -1,6 +1,7 @@
 // Builds /foxandace/ in every language from tools/foxandace.template.html + i18n/foxandace/<lang>.mjs.
 //   node tools/gen-foxandace.mjs
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { slogan } from './brand.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const BASE = 'https://mordansoft.com';
@@ -38,7 +39,7 @@ const built = [];
 for (const L of live) {
   const T = L.code === 'en' ? EN : (await import(`../i18n/foxandace/${L.code}.mjs`)).default;
   if (T.length !== EN.length) throw new Error(`foxandace/${L.code}: ${T.length} strings, en has ${EN.length}`);
-  let h = tpl.replace(/\{\{(\d+)\}\}/g, (_, n) => T[+n]);
+  let h = tpl.replace(/\{\{(\d+)\}\}/g, (_, n) => T[+n]).replaceAll('{{slogan}}', slogan(L.code));
   h = head(h, L);
   h = h.replace(/(<link rel="canonical" href=")[^"]*(">)/, `$1${urlOf(L)}$2`)
     .replace(/(<meta property="og:url" content=")[^"]*(">)/, `$1${urlOf(L)}$2`)

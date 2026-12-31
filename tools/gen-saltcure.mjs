@@ -3,6 +3,7 @@
 // i18n/saltcure/en.mjs is the master: a list of strings in template order ({{n}} = string n).
 // Also rewrites the /saltcure/ entries of sitemap.xml with every language as an alternate.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { slogan } from './brand.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const BASE = 'https://mordansoft.com';
@@ -48,7 +49,7 @@ const skipped = [];
 for (const L of live) {
   const T = (await import(`../i18n/saltcure/${L.code}.mjs`)).default;
   if (T.length !== EN.length) { skipped.push(`${L.code} (${T.length}/${EN.length})`); continue; } // old page stays until the language is retranslated
-  let h = tpl.replace(/\{\{(\d+)\}\}/g, (_, n) => T[+n]);
+  let h = tpl.replace(/\{\{(\d+)\}\}/g, (_, n) => T[+n]).replaceAll('{{slogan}}', slogan(L.code));
   h = head(h, L);
   // App screens exist per build language: swap the English ones where the locale file exists.
   h = h.replace(/\/assets\/img\/saltcure\/screens\/([a-z]+)_en\.webp/g, (m, shot) =>

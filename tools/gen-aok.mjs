@@ -1,6 +1,7 @@
 // Builds /aok/ in every language from tools/aok.template.html + i18n/aok/<lang>.mjs.
 //   node tools/gen-aok.mjs
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { slogan } from './brand.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const BASE = 'https://mordansoft.com';
@@ -57,7 +58,7 @@ for (const L of live) {
   // A locale Ия has not re-translated yet keeps its previous page instead of
   // being rebuilt half in English. Alternates and the sitemap still list it.
   if (T.length !== EN.length) { stale.push(L.code); continue; }
-  let h = tpl.replace(/\{\{(\d+)\}\}/g, (_, n) => T[+n]);
+  let h = tpl.replace(/\{\{(\d+)\}\}/g, (_, n) => T[+n]).replaceAll('{{slogan}}', slogan(L.code));
   h = head(h, L);
   h = h.replace(/(<link rel="canonical" href=")[^"]*(">)/, `$1${urlOf(L)}$2`)
     .replace(/(<meta property="og:url" content=")[^"]*(">)/, `$1${urlOf(L)}$2`)

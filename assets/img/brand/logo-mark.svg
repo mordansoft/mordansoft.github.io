@@ -1,11 +1,1 @@
-
-<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MordanSoft">
-  
-  <rect x="6" y="10" width="26" height="26" rx="7" fill="currentColor" opacity="0.22"></rect>
-  
-  <rect x="12" y="14" width="26" height="26" rx="7" fill="currentColor" opacity="0.45"></rect>
-  
-  <rect x="18" y="18" width="24" height="24" rx="7" fill="#E0632C"></rect>
-  
-  <rect x="24" y="24" width="12" height="12" rx="3.5" fill="#000000" opacity="0.16"></rect>
-</svg>
+<svg width="79" height="67.5" viewBox="0 0 79 67.5" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MordanSoft"><path fill="currentColor" d="M0 67.5V33.5A21.5 21.5 0 0 1 21.5 12H25.5A21.5 21.5 0 0 1 47 33.5V67.5H32V33.5A6.5 6.5 0 0 0 25.5 27H21.5A6.5 6.5 0 0 0 15 33.5V67.5Z"/><path fill="#E2622B" d="M35.914 9.132A21.5 21.5 0 0 1 53.5 0H57.5A21.5 21.5 0 0 1 79 21.5V67.5H64V21.5A6.5 6.5 0 0 0 57.5 15H53.5A6.5 6.5 0 0 0 47.572 18.834A26.5 26.5 0 0 0 35.914 9.132Z"/></svg>

@@ -1,6 +1,1 @@
-
-<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MordanSoft">
-  <rect x="6.75" y="10.75" width="24.5" height="24.5" rx="6.5" stroke="currentColor" stroke-width="1.5" opacity="0.38"></rect>
-  <rect x="12.75" y="14.75" width="24.5" height="24.5" rx="6.5" stroke="currentColor" stroke-width="1.5" opacity="0.66"></rect>
-  <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M25 18h10a7 7 0 0 1 7 7v10a7 7 0 0 1-7 7H25a7 7 0 0 1-7-7V25a7 7 0 0 1 7-7Zm-1 6a3.5 3.5 0 0 0-3.5 3.5v0A3.5 3.5 0 0 0 24 31h8a3.5 3.5 0 0 0 3.5-3.5A3.5 3.5 0 0 0 32 24h-8Z"></path>
-</svg>
+<svg width="79" height="67.5" viewBox="0 0 79 67.5" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MordanSoft"><path fill="currentColor" d="M0 67.5V33.5A21.5 21.5 0 0 1 21.5 12H25.5A21.5 21.5 0 0 1 47 33.5V67.5H32V33.5A6.5 6.5 0 0 0 25.5 27H21.5A6.5 6.5 0 0 0 15 33.5V67.5Z"/><path fill="currentColor" d="M35.914 9.132A21.5 21.5 0 0 1 53.5 0H57.5A21.5 21.5 0 0 1 79 21.5V67.5H64V21.5A6.5 6.5 0 0 0 57.5 15H53.5A6.5 6.5 0 0 0 47.572 18.834A26.5 26.5 0 0 0 35.914 9.132Z"/></svg>
