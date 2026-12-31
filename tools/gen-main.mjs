@@ -44,6 +44,8 @@ for (const L of live) {
   if (T.length !== EN.length) throw new Error(`main/${L.code}: ${T.length} strings, en has ${EN.length}`);
   let h = tpl.replace(/\{\{(\d+)\}\}/g, (_, n) => T[+n]).replaceAll('{{slogan}}', slogan(L.code))
     .replaceAll('{{devMore}}', (await import(`../i18n/services-development/${L.code}.mjs`)).default.more);
+  const form = (await import(`../i18n/contact-form/${L.code}.mjs`)).default;
+  h = h.replace(/\{\{(form\w+)\}\}/g, (_, k) => form[k]);
   h = head(h, L);
   h = h.replace(/(<link rel="canonical" href=")[^"]*(">)/, `$1${urlOf(L)}$2`)
     .replace(/(<meta property="og:url" content=")[^"]*(">)/, `$1${urlOf(L)}$2`)

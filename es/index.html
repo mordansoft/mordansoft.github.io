@@ -229,6 +229,11 @@
     .form input:focus, .form select:focus, .form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
     .form textarea { resize: vertical; min-height: 110px; }
     .form__foot { display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); flex-wrap: wrap; margin-top: var(--space-2); }
+    .form__trap { position: absolute; left: -9999px; }
+    .form__status { margin: var(--space-4) 0 0; font-size: var(--text-sm); color: var(--text-secondary); }
+    .form__status:empty { display: none; }
+    .form__status--ok { color: var(--text-primary); font-weight: 500; }
+    .form button:disabled { opacity: 0.6; }
     .form__hint { font-size: var(--text-xs); color: var(--text-muted); }
 
     .site-footer { background: var(--surface-elevated); border-top: 1px solid var(--border); padding: var(--space-12) 0 var(--space-16); }
@@ -646,7 +651,8 @@
             </div>
           </div>
 
-          <form class="form" id="contact-form" novalidate>
+          <form class="form" id="contact-form" action="https://forms.mordansoft.com/" method="post" novalidate>
+            <div class="form__trap" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
             <div class="form__row form__row--two">
               <div><label for="cf-name">Tu nombre</label><input type="text" id="cf-name" name="name" placeholder="Nombre Apellido" required></div>
               <div><label for="cf-email">Email</label><input type="email" id="cf-email" name="email" placeholder="nombre@empresa.com" required></div>
@@ -662,6 +668,7 @@
               <span class="form__hint">Sin cuenta, sin newsletter. Solo una respuesta.</span>
               <button type="submit" class="ms-btn ms-btn--primary">Enviar<span class="ms-btn__icon"><i data-lucide="arrow-right"></i></span></button>
             </div>
+            <p class="form__status" role="status" data-sending="Enviando…" data-ok="¡Gracias! Tu mensaje va en camino. Respondemos en dos días laborables." data-err="No se pudo enviar. Tu texto sigue aquí: inténtalo de nuevo o escribe a"></p>
           </form>
         </div>
       </div>
@@ -829,10 +836,22 @@
         var name = form.name.value.trim(); var email = form.email.value.trim();
         var topic = form.topic.value; var installs = form.installs.value;
         var message = form.message.value.trim();
-        if (!name || !email || !message) { alert('Por favor, completa nombre, email y mensaje.'); return; }
-        var subject = '[mordansoft.com] ' + topic + ' — ' + name;
-        var body = 'From: ' + name + ' <' + email + '>\n' + 'Topic: ' + topic + '\n' + 'Installs: ' + installs + '\n\n' + message + '\n';
-        window.location.href = 'mailto:mordansoft@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { alert('Por favor, completa nombre, email y mensaje.'); return; }
+        var status = form.querySelector('.form__status'); var button = form.querySelector('button[type=submit]');
+        var show = function (state) {
+          status.className = 'form__status form__status--' + state;
+          status.textContent = status.getAttribute('data-' + state);
+          if (state === 'err') { var a = document.createElement('a'); a.href = 'mailto:mordansoft@gmail.com'; a.textContent = 'mordansoft@gmail.com'; status.append(' ', a); }
+        };
+        if (button.disabled) return;
+        button.disabled = true; show('sending');
+        var abort = new AbortController(); var timer = setTimeout(function () { abort.abort(); }, 15000);
+        fetch(form.action, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: abort.signal,
+          body: JSON.stringify({ name: name, email: email, topic: topic, installs: installs, message: message, website: form.website.value, page: location.pathname })
+        }).then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); show('ok'); })
+          .catch(function () { show('err'); })
+          .finally(function () { clearTimeout(timer); button.disabled = false; });
       });
     }());
   </script>
