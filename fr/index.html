@@ -213,6 +213,7 @@
     .contact__grid { display: grid; grid-template-columns: 1fr; gap: var(--space-10); }
     @media (min-width: 940px) { .contact__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--space-16); } }
     .contact .section__title { color: var(--grey-0); }
+    @media (max-width: 767px) { #contact { scroll-margin-top: 28px; } }
     .contact__eyebrow { color: var(--accent); font-family: var(--font-mono); font-size: var(--text-eyebrow); letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; }
     .contact__lead { font-size: var(--text-base); color: var(--grey-400); margin-top: var(--space-5); max-width: 44ch; }
     .contact__rows { display: flex; flex-direction: column; gap: var(--space-3); margin-top: var(--space-8); }
@@ -643,7 +644,7 @@
         <div class="contact__grid">
           <div>
             <span class="contact__eyebrow">// Nous contacter</span>
-            <h2 class="section__title" style="margin-top: var(--space-3)">Parlez-nous de<br>votre app.</h2>
+            <h2 class="section__title" style="margin-top: var(--space-3)">Parlez-nous de<br>votre projet.</h2>
             <p class="contact__lead">Quelques infos aident à répondre juste. On répond sous deux jours ouvrés — lun-ven, heure de Kyiv.</p>
             <div class="contact__rows">
               <div class="contact__row"><span class="contact__row-label">EMAIL</span><a href="mailto:mordansoft@gmail.com">mordansoft@gmail.com</a></div>
@@ -658,11 +659,11 @@
               <div><label for="cf-email">Email</label><input type="email" id="cf-email" name="email" placeholder="prenom@entreprise.com" required></div>
             </div>
             <div class="form__row form__row--two">
-              <div><label for="cf-topic">De quoi s’agit-il ?</label><select id="cf-topic" name="topic"><option>App data review</option><option>Créer une nouvelle app Flutter</option><option>Aide sur une app existante</option><option>Autre chose</option></select></div>
-              <div><label for="cf-installs">Installations à ce jour</label><select id="cf-installs" name="installs"><option>Pas encore lancée</option><option>Moins de 10K</option><option>10K – 100K</option><option>100K – 1M</option><option>Plus de 1M</option></select></div>
+              <div><label for="cf-topic">De quoi s’agit-il ?</label><select id="cf-topic" name="topic"><option>Application</option><option data-no-installs>Site web</option><option>Maintenance d’un projet existant</option><option>App data review</option><option>Autre chose</option></select></div>
+              <div id="cf-installs-box"><label for="cf-installs">Installations à ce jour</label><select id="cf-installs" name="installs"><option>Pas encore lancée</option><option>Moins de 10K</option><option>10K – 100K</option><option>100K – 1M</option><option>Plus de 1M</option></select></div>
             </div>
             <div class="form__row">
-              <div><label for="cf-message">Que vous faut-il ?</label><textarea id="cf-message" name="message" rows="4" placeholder="Quelques lignes sur l’app, la question, l’échéance s’il y en a." required></textarea></div>
+              <div><label for="cf-message">Que vous faut-il ?</label><textarea id="cf-message" name="message" rows="4" placeholder="Quelques lignes sur le projet, la question, l’échéance s’il y en a." required></textarea></div>
             </div>
             <div class="form__foot">
               <span class="form__hint">Pas de compte, pas de newsletter. Juste une réponse.</span>
@@ -831,10 +832,14 @@
     (function () {
       var form = document.getElementById('contact-form');
       if (!form) return;
+      // A website has no installs: hide that question and send it empty.
+      var noInstalls = function () { return form.topic.selectedOptions[0].hasAttribute('data-no-installs'); };
+      var syncInstalls = function () { document.getElementById('cf-installs-box').hidden = noInstalls(); };
+      form.topic.addEventListener('change', syncInstalls); window.addEventListener('pageshow', syncInstalls);
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         var name = form.name.value.trim(); var email = form.email.value.trim();
-        var topic = form.topic.value; var installs = form.installs.value;
+        var topic = form.topic.value; var installs = noInstalls() ? '' : form.installs.value;
         var message = form.message.value.trim();
         if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { alert('Merci de remplir nom, email et message.'); return; }
         var status = form.querySelector('.form__status'); var button = form.querySelector('button[type=submit]');
@@ -849,7 +854,7 @@
         fetch(form.action, {
           method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: abort.signal,
           body: JSON.stringify({ name: name, email: email, topic: topic, installs: installs, message: message, website: form.website.value, page: location.pathname })
-        }).then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); show('ok'); })
+        }).then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); syncInstalls(); show('ok'); })
           .catch(function () { show('err'); })
           .finally(function () { clearTimeout(timer); button.disabled = false; });
       });

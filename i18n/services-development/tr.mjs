@@ -6,7 +6,6 @@ export default {
   h1: "Uygulamalar ve siteler.<br>Fikirden desteğe.",
   lead: "Sıfırdan yapıyor, yayına alıyor, çalışan projeleri devralıyoruz. Fiyatı ve süreyi başlamadan söylüyoruz.",
   cta: "Projenizi anlatın",
-  subj: "Yeni proje",
   w1: "Uygulamalar",
   w1d: "iOS ve Android, mağazalara gönderime hazır",
   w2: "Web siteleri",

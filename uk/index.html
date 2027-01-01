@@ -213,6 +213,7 @@
     .contact__grid { display: grid; grid-template-columns: 1fr; gap: var(--space-10); }
     @media (min-width: 940px) { .contact__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--space-16); } }
     .contact .section__title { color: var(--grey-0); }
+    @media (max-width: 767px) { #contact { scroll-margin-top: 28px; } }
     .contact__eyebrow { color: var(--accent); font-family: var(--font-mono); font-size: var(--text-eyebrow); letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; }
     .contact__lead { font-size: var(--text-base); color: var(--grey-400); margin-top: var(--space-5); max-width: 44ch; }
     .contact__rows { display: flex; flex-direction: column; gap: var(--space-3); margin-top: var(--space-8); }
@@ -643,7 +644,7 @@
         <div class="contact__grid">
           <div>
             <span class="contact__eyebrow">// Зв’язатися</span>
-            <h2 class="section__title" style="margin-top: var(--space-3)">Розкажіть про<br>свій застосунок.</h2>
+            <h2 class="section__title" style="margin-top: var(--space-3)">Розкажіть про<br>свій проєкт.</h2>
             <p class="contact__lead">Кілька деталей допоможуть відповісти по суті. Відповідаємо впродовж двох робочих днів — пн-пт, за київським часом.</p>
             <div class="contact__rows">
               <div class="contact__row"><span class="contact__row-label">EMAIL</span><a href="mailto:mordansoft@gmail.com">mordansoft@gmail.com</a></div>
@@ -658,11 +659,11 @@
               <div><label for="cf-email">Email</label><input type="email" id="cf-email" name="email" placeholder="name@company.com" required></div>
             </div>
             <div class="form__row form__row--two">
-              <div><label for="cf-topic">Про що мова?</label><select id="cf-topic" name="topic"><option>App data review</option><option>Новий Flutter-застосунок</option><option>Допомога з наявним застосунком</option><option>Щось інше</option></select></div>
-              <div><label for="cf-installs">Скільки встановлень</label><select id="cf-installs" name="installs"><option>Ще не випустили</option><option>До 10K</option><option>10K – 100K</option><option>100K – 1M</option><option>Понад 1M</option></select></div>
+              <div><label for="cf-topic">Про що мова?</label><select id="cf-topic" name="topic"><option>Застосунок</option><option data-no-installs>Сайт</option><option>Підтримка готового проєкту</option><option>App data review</option><option>Щось інше</option></select></div>
+              <div id="cf-installs-box"><label for="cf-installs">Скільки встановлень</label><select id="cf-installs" name="installs"><option>Ще не випустили</option><option>До 10K</option><option>10K – 100K</option><option>100K – 1M</option><option>Понад 1M</option></select></div>
             </div>
             <div class="form__row">
-              <div><label for="cf-message">Що саме потрібно?</label><textarea id="cf-message" name="message" rows="4" placeholder="Кілька рядків про застосунок, запитання, дедлайн, якщо є." required></textarea></div>
+              <div><label for="cf-message">Що саме потрібно?</label><textarea id="cf-message" name="message" rows="4" placeholder="Кілька рядків про проєкт, запитання, дедлайн, якщо є." required></textarea></div>
             </div>
             <div class="form__foot">
               <span class="form__hint">Без акаунта, без розсилки. Просто відповідь.</span>
@@ -831,10 +832,14 @@
     (function () {
       var form = document.getElementById('contact-form');
       if (!form) return;
+      // A website has no installs: hide that question and send it empty.
+      var noInstalls = function () { return form.topic.selectedOptions[0].hasAttribute('data-no-installs'); };
+      var syncInstalls = function () { document.getElementById('cf-installs-box').hidden = noInstalls(); };
+      form.topic.addEventListener('change', syncInstalls); window.addEventListener('pageshow', syncInstalls);
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         var name = form.name.value.trim(); var email = form.email.value.trim();
-        var topic = form.topic.value; var installs = form.installs.value;
+        var topic = form.topic.value; var installs = noInstalls() ? '' : form.installs.value;
         var message = form.message.value.trim();
         if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { alert('Заповніть, будь ласка, ім’я, email і повідомлення.'); return; }
         var status = form.querySelector('.form__status'); var button = form.querySelector('button[type=submit]');
@@ -849,7 +854,7 @@
         fetch(form.action, {
           method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: abort.signal,
           body: JSON.stringify({ name: name, email: email, topic: topic, installs: installs, message: message, website: form.website.value, page: location.pathname })
-        }).then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); show('ok'); })
+        }).then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); syncInstalls(); show('ok'); })
           .catch(function () { show('err'); })
           .finally(function () { clearTimeout(timer); button.disabled = false; });
       });

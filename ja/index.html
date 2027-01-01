@@ -213,6 +213,7 @@
     .contact__grid { display: grid; grid-template-columns: 1fr; gap: var(--space-10); }
     @media (min-width: 940px) { .contact__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--space-16); } }
     .contact .section__title { color: var(--grey-0); }
+    @media (max-width: 767px) { #contact { scroll-margin-top: 28px; } }
     .contact__eyebrow { color: var(--accent); font-family: var(--font-mono); font-size: var(--text-eyebrow); letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; }
     .contact__lead { font-size: var(--text-base); color: var(--grey-400); margin-top: var(--space-5); max-width: 44ch; }
     .contact__rows { display: flex; flex-direction: column; gap: var(--space-3); margin-top: var(--space-8); }
@@ -643,7 +644,7 @@
         <div class="contact__grid">
           <div>
             <span class="contact__eyebrow">// お問い合わせ</span>
-            <h2 class="section__title" style="margin-top: var(--space-3)">アプリについて、<br>お聞かせください。</h2>
+            <h2 class="section__title" style="margin-top: var(--space-3)">プロジェクトについて、<br>お聞かせください。</h2>
             <p class="contact__lead">いくつか詳細を教えていただけると、より的確にお答えできます。ご返信は2営業日以内、月曜から金曜（キーウ時間）です。</p>
             <div class="contact__rows">
               <div class="contact__row"><span class="contact__row-label">メール</span><a href="mailto:mordansoft@gmail.com">mordansoft@gmail.com</a></div>
@@ -658,11 +659,11 @@
               <div><label for="cf-email">メールアドレス</label><input type="email" id="cf-email" name="email" placeholder="jane@company.com" required></div>
             </div>
             <div class="form__row form__row--two">
-              <div><label for="cf-topic">ご用件は何ですか？</label><select id="cf-topic" name="topic"><option>App data review</option><option>新しい Flutter アプリを作りたい</option><option>既存のアプリについて相談したい</option><option>その他</option></select></div>
-              <div><label for="cf-installs">これまでのインストール数</label><select id="cf-installs" name="installs"><option>まだ公開していません</option><option>1万未満</option><option>1万〜10万</option><option>10万〜100万</option><option>100万以上</option></select></div>
+              <div><label for="cf-topic">ご用件は何ですか？</label><select id="cf-topic" name="topic"><option>アプリ</option><option data-no-installs>ウェブサイト</option><option>既存プロジェクトのサポート</option><option>App data review</option><option>その他</option></select></div>
+              <div id="cf-installs-box"><label for="cf-installs">これまでのインストール数</label><select id="cf-installs" name="installs"><option>まだ公開していません</option><option>1万未満</option><option>1万〜10万</option><option>10万〜100万</option><option>100万以上</option></select></div>
             </div>
             <div class="form__row">
-              <div><label for="cf-message">ご希望の内容は？</label><textarea id="cf-message" name="message" rows="4" placeholder="アプリのこと、知りたいこと、期限があればその期限を、数行でお書きください。" required></textarea></div>
+              <div><label for="cf-message">ご希望の内容は？</label><textarea id="cf-message" name="message" rows="4" placeholder="プロジェクトのこと、知りたいこと、期限があればその期限を、数行でお書きください。" required></textarea></div>
             </div>
             <div class="form__foot">
               <span class="form__hint">アカウント登録もニュースレターもありません。お返事だけをお届けします。</span>
@@ -831,10 +832,14 @@
     (function () {
       var form = document.getElementById('contact-form');
       if (!form) return;
+      // A website has no installs: hide that question and send it empty.
+      var noInstalls = function () { return form.topic.selectedOptions[0].hasAttribute('data-no-installs'); };
+      var syncInstalls = function () { document.getElementById('cf-installs-box').hidden = noInstalls(); };
+      form.topic.addEventListener('change', syncInstalls); window.addEventListener('pageshow', syncInstalls);
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         var name = form.name.value.trim(); var email = form.email.value.trim();
-        var topic = form.topic.value; var installs = form.installs.value;
+        var topic = form.topic.value; var installs = noInstalls() ? '' : form.installs.value;
         var message = form.message.value.trim();
         if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { alert('お名前、メールアドレス、メッセージをご入力ください。'); return; }
         var status = form.querySelector('.form__status'); var button = form.querySelector('button[type=submit]');
@@ -849,7 +854,7 @@
         fetch(form.action, {
           method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: abort.signal,
           body: JSON.stringify({ name: name, email: email, topic: topic, installs: installs, message: message, website: form.website.value, page: location.pathname })
-        }).then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); show('ok'); })
+        }).then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); syncInstalls(); show('ok'); })
           .catch(function () { show('err'); })
           .finally(function () { clearTimeout(timer); button.disabled = false; });
       });

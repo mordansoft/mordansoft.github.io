@@ -6,7 +6,6 @@ export default {
   h1: "Apps and websites.<br>From idea to upkeep.",
   lead: "We build from scratch, put it online and take over what already works. You get the price and the deadline before we start.",
   cta: "Tell us about your project",
-  subj: "New project",
   w1: "Apps",
   w1d: "iOS and Android, ready to submit to the stores",
   w2: "Websites",

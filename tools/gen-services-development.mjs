@@ -44,7 +44,6 @@ for (const L of LANGS) {
   const vars = {
     ...T, services,
     lang: L.code, og: L.og, url: urlOf(L), alternates, menu: menu(L), slogan: slogan(L.code),
-    mail: `mailto:mordansoft@gmail.com?subject=${encodeURIComponent(T.subj)}`,
     capApps: T.capApps.replace('{aok}', a('aok', 'Angle of Knife')).replace('{tone}', a('toneladder', 'Toneladder')),
     works: APPS.map(([s, n, i]) => `<li><a class="work" href="${local(L, s + '/')}"><img src="/assets/${i}" alt="" width="56" height="56"><span><b>${n}</b><span>${T[s]}</span></span></a></li>`).join(''),
     adr: local(L, 'services/app-data-review/'),
